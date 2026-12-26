@@ -1,0 +1,30 @@
+PANIPATHUB BRAND FILTER, CATALOGUE AND RATINGS UPDATE
+======================================================
+Catalogue:
+- 22 main/subcategories, with 10 demo products per category = 220 listings.
+- 10 primary image files and 10 gallery image files per category = 440 product/gallery images.
+- Category-specific product photography, brand/model labels, sample prices, specifications,
+  stock and new/refurbished condition values.
+- 40+ recognisable computer and IT brands represented across the relevant categories.
+
+Filters:
+- Brand filters are category-aware: only brands with products in the selected category appear.
+- Multi-select checkboxes support selecting several brands at once.
+- Ticking/unticking a brand submits the filter and refreshes the product grid on the right.
+- Price range, condition, stock and sort filters are supported; price inputs apply on change.
+
+Ratings and customer feedback:
+- Product cards show rating and review count.
+- Product detail pages show average rating and customer feedback cards.
+- Demo seed creates clearly labelled sample reviews for preview only. They are not verified
+  purchases or genuine customer feedback and should be replaced with actual reviews before launch.
+
+XAMPP UPDATE:
+1. Back up the existing database.
+2. Replace the project folder with this ZIP's `panipathub` folder.
+3. Open http://localhost/panipathub/setup.php and connect to the existing database.
+4. Use the demo products seed action to refresh the 220 demo products, images, brands and sample reviews.
+5. Browse a category, tick multiple brands, and confirm the right-hand product grid changes.
+6. Remove or disable setup/seed tools before public production deployment.
+
+All names, specifications, pricing, stock, ratings and review text are illustrative demo data.

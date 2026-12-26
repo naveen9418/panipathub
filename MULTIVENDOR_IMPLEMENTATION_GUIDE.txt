@@ -1,0 +1,91 @@
+PANIPATHUB MULTI-VENDOR MARKETPLACE – IMPLEMENTATION GUIDE
+==========================================================
+
+BUSINESS RULES
+- Seller types: registered business/shop and individual.
+- Marketplace commission: 5% of seller product line value (unit selling price x quantity).
+- Commission is created only when the admin changes the order status to Delivered.
+- Cancelled and returned orders reverse unpaid commissions.
+- Seller accounts are automatically approved 2 minutes after registration. The auto-approval worker runs from Windows Task Scheduler every minute; seller login/dashboard also runs the rule when opened.
+- Seller product listings require separate manual admin approval.
+- Storefront displays only products with status=active and approval_status=approved.
+
+NEW SELLER URLS
+- Seller registration: /seller/register.php
+- Seller login: /seller/login.php
+- Seller centre: /seller/
+
+NEW ADMIN URLS
+- Seller applications: /admin/sellers.php
+- Product approvals: /admin/approvals.php
+- Commissions and payouts: /admin/commissions.php
+- Orders: /admin/orders.php (mark orders Delivered to calculate commission)
+
+SELLER WORKFLOW
+1. Seller creates account and submits shop/individual details.
+2. Seller is initially Pending. A registration notification email is sent to panipathub24@gmail.com.
+3. Two minutes after created_at, the scheduled worker changes the seller to Approved automatically. Opening seller login/dashboard also processes any due approvals.
+4. Approved seller signs in and submits product information and one main image.
+5. Product remains Pending and is not visible to customers.
+6. Admin manually approves/rejects the product.
+7. Approved product appears in the public catalogue.
+8. Customer places COD order. Order items retain seller ownership and 5% commission rate.
+9. Admin marks order Delivered. A 5% commission ledger row is created once per seller order item.
+10. Admin records payout reference and marks the commission paid.
+
+DATABASE MIGRATION
+- New migration: database/migrations/003_multivendor_marketplace.sql
+- The local setup page runs it once when "Install or repair" is selected.
+- Existing demo products remain marketplace-owned (seller_id NULL) and approved.
+- New tables: sellers, seller_documents, seller_commissions, seller_payouts, schema_migrations.
+- New product columns: seller_id, approval_status, rejection_note.
+- New order item columns: seller_id, commission_rate, commission_amount.
+
+XAMPP INSTALL / UPDATE
+1. Back up the current PanipatHub folder and export panipathub_db in phpMyAdmin.
+2. Extract this ZIP and replace the old project folder in C:\\xampp\\htdocs\\panipathub.
+3. Start Apache and MySQL in XAMPP.
+4. Open http://localhost/panipathub/setup.php
+5. In "Tables and categories", click "Install or repair". This applies the one-time multi-vendor database migration.
+6. Open http://localhost/panipathub/admin/login.php and sign in with the existing admin account.
+7. Use Seller applications, Product approvals, Orders, and Seller commissions from the admin navigation.
+8. Test seller registration at http://localhost/panipathub/seller/register.php using a separate email address.
+9. Approve the seller in Admin > Sellers.
+10. Sign in at /seller/login.php, add a test product, approve it in Admin > Product approvals, and verify it appears in the shop.
+11. Place a COD test order for that seller product. Mark the order Delivered in Admin > Orders. Check the 5% ledger under Admin > Commissions.
+12. Record a test UTR/reference and mark the commission paid only after a real transfer.
+13. Configure SMTP in the private .env file (copy .env.example). For Gmail, use a Google App Password for the sender account; the destination is fixed to panipathub24@gmail.com.
+14. Windows Task Scheduler: create a task that repeats every 1 minute. Program: C:\\xampp\\php\\php.exe. Argument: C:\\xampp\\htdocs\\panipathub\\public\\cron\\auto_approve_sellers.php. Start in: C:\\xampp\\htdocs\\panipathub. This makes approval happen in the background even when no seller is browsing.
+15. Test email delivery with a real SMTP sender account; registration itself continues if SMTP is not configured, and mail errors are written to storage/logs/app.log.
+
+SECURITY / PRODUCTION ITEMS STILL REQUIRED
+- This local demo implements seller application, seller login using the shared customer user table, seller dashboard, image upload validation, manual seller/product approval and commission ledger.
+- Seller document upload/KYC workflow is represented by a table but the upload/review UI is not implemented.
+- Bank details are deliberately not collected in this demo. Add secure encrypted bank-detail collection and verify account ownership before payouts.
+- Customer checkout remains Cash on Delivery only. A marketplace-capable payment gateway, split settlements/escrow and webhook verification are not integrated.
+- Shipping labels, courier APIs, seller-specific return pickup, GST-compliant seller invoices/credit notes, TCS/TDS applicability, dispute handling, and seller service-level rules need production integration.
+- Get Indian marketplace, GST, consumer protection, privacy and tax requirements reviewed by a qualified professional before launch.
+- Seller-upload directory disables indexing and blocks executable script extensions through Apache .htaccess.
+- Use HTTPS, strong admin passwords, production secret management, off-site backups, malware scanning, rate limiting, upload quotas and audit logs.
+- Disable or restrict setup.php after initial installation. Do not expose demo seeding tools publicly.
+
+COMMISSION EXAMPLE
+Product line amount: ₹20,000 x 1
+PanipatHub commission: ₹20,000 x 5% = ₹1,000
+Seller net before applicable taxes/other agreed deductions: ₹19,000
+For 2 units at ₹20,000 each: gross ₹40,000, commission ₹2,000, seller net ₹38,000.
+
+
+AUTO-APPROVAL + REGISTRATION EMAIL UPDATE
+- Seller registration status: Pending for up to 2 minutes, then automatically Approved.
+- A CLI-only worker is included at public/cron/auto_approve_sellers.php. Schedule it every minute in Windows Task Scheduler. Seller login/dashboard also runs overdue approvals on page load as a fallback.
+- Product listings are NOT auto-approved: each seller product still requires manual admin approval.
+- Every new seller registration triggers an email notification to panipathub24@gmail.com.
+- Email delivery requires SMTP credentials in the private .env file. SMTP_HOST, SMTP_PORT, SMTP_ENCRYPTION, SMTP_USERNAME, SMTP_PASSWORD, SMTP_FROM_EMAIL and SMTP_FROM_NAME are documented in .env.example. For Gmail sender accounts, use a Google App Password; never put credentials in source code or share them in chat.
+
+
+PRODUCT DETAIL IMAGE GALLERY UPDATE
+- Product detail page uses a fixed-size image stage with vertical thumbnails on desktop and a horizontal thumbnail strip on mobile.
+- Clicking a thumbnail updates the main image without changing the image-stage dimensions.
+- Clicking the main image opens the image viewer. Zoom in/out buttons, mouse-wheel zoom and drag-to-pan are supported in the viewer.
+- Product images use object-fit: contain to avoid cropping/stretching.

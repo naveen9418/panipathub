@@ -1,0 +1,19 @@
+PANIPATHUB IMAGE UPDATE
+=======================
+This package replaces the generic category placeholders with generated ecommerce
+studio product photography across all 44 demo products.
+
+Included image assets:
+- 44 primary product images
+- 44 alternate product gallery images
+- 22 category tile images
+- Laptop, monitor and CCTV hero collection images
+- A desktop homepage visual design reference in docs/
+
+New and refurbished laptops have separate image selections. Refurbished product
+records are marked as refurbished in the demo seed data. All product imagery,
+prices, brands, specifications and stock are illustrative demo content only;
+they are not photographs or verified specifications of a specific retail SKU.
+
+To see product photos on the product page, run the setup process and then click
+"Add demo products to all categories" so the database stores both image views.
