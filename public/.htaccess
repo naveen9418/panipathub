@@ -1,0 +1,11 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule (^|/)\.(?!well-known) - [F]
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/css "access plus 7 days"
+ExpiresByType image/webp "access plus 30 days"
+</IfModule>
+RewriteRule ^category/([a-z0-9-]+)/?$ shop.php?category=$1 [L,QSA]
+RewriteRule ^sitemap\.xml$ sitemap.php [L]

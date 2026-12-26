@@ -1,0 +1,3806 @@
+{
+  "laptops": [
+    {
+      "name": "Dell Core i3 8GB 512GB SSD (Demo)",
+      "price": 30200,
+      "specs": {
+        "Display": "Full HD",
+        "RAM": "16 GB",
+        "Storage": "512 GB SSD",
+        "Processor": "Demo Intel Core / AMD Ryzen class",
+        "Connectivity": "Wi-Fi, Bluetooth, USB and HDMI",
+        "Operating system": "Not included in demo listing",
+        "Brand": "Dell",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/laptops-1.webp",
+      "description": "Dell Core i3 8GB 512GB SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "new"
+    },
+    {
+      "name": "HP Core i5 16GB 512GB SSD (Demo)",
+      "price": 47900,
+      "specs": {
+        "Display": "Full HD",
+        "RAM": "16 GB",
+        "Storage": "512 GB SSD",
+        "Processor": "Demo Intel Core / AMD Ryzen class",
+        "Connectivity": "Wi-Fi, Bluetooth, USB and HDMI",
+        "Operating system": "Not included in demo listing",
+        "Brand": "HP",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/laptops-2.webp",
+      "description": "HP Core i5 16GB 512GB SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HP",
+      "condition": "new"
+    },
+    {
+      "name": "Lenovo Core i7 16GB 1TB SSD (Demo)",
+      "price": 41000,
+      "specs": {
+        "Display": "Full HD",
+        "RAM": "16 GB",
+        "Storage": "512 GB SSD",
+        "Processor": "Demo Intel Core / AMD Ryzen class",
+        "Connectivity": "Wi-Fi, Bluetooth, USB and HDMI",
+        "Operating system": "Not included in demo listing",
+        "Brand": "Lenovo",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/laptops-3.webp",
+      "description": "Lenovo Core i7 16GB 1TB SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Lenovo",
+      "condition": "new"
+    },
+    {
+      "name": "ASUS Ryzen 5 16GB 512GB SSD (Demo)",
+      "price": 62200,
+      "specs": {
+        "Display": "Full HD",
+        "RAM": "16 GB",
+        "Storage": "512 GB SSD",
+        "Processor": "Demo Intel Core / AMD Ryzen class",
+        "Connectivity": "Wi-Fi, Bluetooth, USB and HDMI",
+        "Operating system": "Not included in demo listing",
+        "Brand": "ASUS",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/laptops-4.webp",
+      "description": "ASUS Ryzen 5 16GB 512GB SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASUS",
+      "condition": "new"
+    },
+    {
+      "name": "Acer Business 14-inch FHD (Demo)",
+      "price": 51700,
+      "specs": {
+        "Display": "Full HD",
+        "RAM": "16 GB",
+        "Storage": "512 GB SSD",
+        "Processor": "Demo Intel Core / AMD Ryzen class",
+        "Connectivity": "Wi-Fi, Bluetooth, USB and HDMI",
+        "Operating system": "Not included in demo listing",
+        "Brand": "Acer",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/laptops-5.webp",
+      "description": "Acer Business 14-inch FHD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Acer",
+      "condition": "new"
+    },
+    {
+      "name": "Apple Slim 15.6-inch FHD (Demo)",
+      "price": 76400,
+      "specs": {
+        "Display": "Full HD",
+        "RAM": "16 GB",
+        "Storage": "512 GB SSD",
+        "Processor": "Demo Intel Core / AMD Ryzen class",
+        "Connectivity": "Wi-Fi, Bluetooth, USB and HDMI",
+        "Operating system": "Not included in demo listing",
+        "Brand": "Apple",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/laptops-6.webp",
+      "description": "Apple Slim 15.6-inch FHD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Apple",
+      "condition": "new"
+    },
+    {
+      "name": "MSI Creator 16GB 1TB SSD (Demo)",
+      "price": 62400,
+      "specs": {
+        "Display": "Full HD",
+        "RAM": "16 GB",
+        "Storage": "512 GB SSD",
+        "Processor": "Demo Intel Core / AMD Ryzen class",
+        "Connectivity": "Wi-Fi, Bluetooth, USB and HDMI",
+        "Operating system": "Not included in demo listing",
+        "Brand": "MSI",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/laptops-7.webp",
+      "description": "MSI Creator 16GB 1TB SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "MSI",
+      "condition": "new"
+    },
+    {
+      "name": "Samsung Gaming 16GB RTX Series (Demo)",
+      "price": 90700,
+      "specs": {
+        "Display": "Full HD",
+        "RAM": "16 GB",
+        "Storage": "512 GB SSD",
+        "Processor": "Demo Intel Core / AMD Ryzen class",
+        "Connectivity": "Wi-Fi, Bluetooth, USB and HDMI",
+        "Operating system": "Not included in demo listing",
+        "Brand": "Samsung",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/laptops-8.webp",
+      "description": "Samsung Gaming 16GB RTX Series (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Samsung",
+      "condition": "new"
+    },
+    {
+      "name": "LG Ultrabook 16GB SSD (Demo)",
+      "price": 73100,
+      "specs": {
+        "Display": "Full HD",
+        "RAM": "16 GB",
+        "Storage": "512 GB SSD",
+        "Processor": "Demo Intel Core / AMD Ryzen class",
+        "Connectivity": "Wi-Fi, Bluetooth, USB and HDMI",
+        "Operating system": "Not included in demo listing",
+        "Brand": "LG",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/laptops-9.webp",
+      "description": "LG Ultrabook 16GB SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "LG",
+      "condition": "new"
+    },
+    {
+      "name": "Microsoft Professional 15-inch (Demo)",
+      "price": 104900,
+      "specs": {
+        "Display": "Full HD",
+        "RAM": "16 GB",
+        "Storage": "512 GB SSD",
+        "Processor": "Demo Intel Core / AMD Ryzen class",
+        "Connectivity": "Wi-Fi, Bluetooth, USB and HDMI",
+        "Operating system": "Not included in demo listing",
+        "Brand": "Microsoft",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/laptops-10.webp",
+      "description": "Microsoft Professional 15-inch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Microsoft",
+      "condition": "new"
+    }
+  ],
+  "desktop-computers": [
+    {
+      "name": "Dell Office Desktop Core i3 (Demo)",
+      "price": 25200,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "512 GB SSD",
+        "OS": "Not included",
+        "Processor": "Demo desktop processor",
+        "Ports": "USB, HDMI / DisplayPort (varies)",
+        "Use case": "Office and home computing",
+        "Brand": "Dell",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/desktop-computers-1.webp",
+      "description": "Dell Office Desktop Core i3 (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "new"
+    },
+    {
+      "name": "HP Business Desktop Core i5 (Demo)",
+      "price": 40000,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "512 GB SSD",
+        "OS": "Not included",
+        "Processor": "Demo desktop processor",
+        "Ports": "USB, HDMI / DisplayPort (varies)",
+        "Use case": "Office and home computing",
+        "Brand": "HP",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/desktop-computers-2.webp",
+      "description": "HP Business Desktop Core i5 (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HP",
+      "condition": "new"
+    },
+    {
+      "name": "Lenovo Tower PC Core i7 (Demo)",
+      "price": 34200,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "512 GB SSD",
+        "OS": "Not included",
+        "Processor": "Demo desktop processor",
+        "Ports": "USB, HDMI / DisplayPort (varies)",
+        "Use case": "Office and home computing",
+        "Brand": "Lenovo",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/desktop-computers-3.webp",
+      "description": "Lenovo Tower PC Core i7 (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Lenovo",
+      "condition": "new"
+    },
+    {
+      "name": "ASUS Compact Mini PC (Demo)",
+      "price": 52000,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "512 GB SSD",
+        "OS": "Not included",
+        "Processor": "Demo desktop processor",
+        "Ports": "USB, HDMI / DisplayPort (varies)",
+        "Use case": "Office and home computing",
+        "Brand": "ASUS",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/desktop-computers-4.webp",
+      "description": "ASUS Compact Mini PC (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASUS",
+      "condition": "new"
+    },
+    {
+      "name": "Acer Workstation 32GB RAM (Demo)",
+      "price": 43300,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "512 GB SSD",
+        "OS": "Not included",
+        "Processor": "Demo desktop processor",
+        "Ports": "USB, HDMI / DisplayPort (varies)",
+        "Use case": "Office and home computing",
+        "Brand": "Acer",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/desktop-computers-5.webp",
+      "description": "Acer Workstation 32GB RAM (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Acer",
+      "condition": "new"
+    },
+    {
+      "name": "Intel Home Desktop 8GB RAM (Demo)",
+      "price": 64000,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "512 GB SSD",
+        "OS": "Not included",
+        "Processor": "Demo desktop processor",
+        "Ports": "USB, HDMI / DisplayPort (varies)",
+        "Use case": "Office and home computing",
+        "Brand": "Intel",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/desktop-computers-6.webp",
+      "description": "Intel Home Desktop 8GB RAM (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Intel",
+      "condition": "new"
+    },
+    {
+      "name": "Zebronics Gaming Tower 16GB (Demo)",
+      "price": 52300,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "512 GB SSD",
+        "OS": "Not included",
+        "Processor": "Demo desktop processor",
+        "Ports": "USB, HDMI / DisplayPort (varies)",
+        "Use case": "Office and home computing",
+        "Brand": "Zebronics",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/desktop-computers-7.webp",
+      "description": "Zebronics Gaming Tower 16GB (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Zebronics",
+      "condition": "new"
+    },
+    {
+      "name": "Ant Esports All-in-One PC 23-inch (Demo)",
+      "price": 75900,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "512 GB SSD",
+        "OS": "Not included",
+        "Processor": "Demo desktop processor",
+        "Ports": "USB, HDMI / DisplayPort (varies)",
+        "Use case": "Office and home computing",
+        "Brand": "Ant Esports",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/desktop-computers-8.webp",
+      "description": "Ant Esports All-in-One PC 23-inch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Ant Esports",
+      "condition": "new"
+    },
+    {
+      "name": "Apple Small Form Factor PC (Demo)",
+      "price": 61300,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "512 GB SSD",
+        "OS": "Not included",
+        "Processor": "Demo desktop processor",
+        "Ports": "USB, HDMI / DisplayPort (varies)",
+        "Use case": "Office and home computing",
+        "Brand": "Apple",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/desktop-computers-9.webp",
+      "description": "Apple Small Form Factor PC (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Apple",
+      "condition": "new"
+    },
+    {
+      "name": "MSI Professional Workstation (Demo)",
+      "price": 87900,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "512 GB SSD",
+        "OS": "Not included",
+        "Processor": "Demo desktop processor",
+        "Ports": "USB, HDMI / DisplayPort (varies)",
+        "Use case": "Office and home computing",
+        "Brand": "MSI",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/desktop-computers-10.webp",
+      "description": "MSI Professional Workstation (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "MSI",
+      "condition": "new"
+    }
+  ],
+  "refurbished-computers": [
+    {
+      "name": "Dell Refurbished Business i3 Grade A (Demo)",
+      "price": 10800,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Grade": "A",
+        "Condition grade": "A (demo)",
+        "Testing": "Basic hardware checks (sample)",
+        "Use case": "Office and learning",
+        "Brand": "Dell",
+        "Model": "Sample 100",
+        "Condition": "Refurbished Grade A"
+      },
+      "image": "assets/images/placeholders/demo/refurbished-computers-1.webp",
+      "description": "Dell Refurbished Business i3 Grade A (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "refurbished"
+    },
+    {
+      "name": "HP Refurbished Business i5 Grade A (Demo)",
+      "price": 17300,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Grade": "A",
+        "Condition grade": "A (demo)",
+        "Testing": "Basic hardware checks (sample)",
+        "Use case": "Office and learning",
+        "Brand": "HP",
+        "Model": "Sample 101",
+        "Condition": "Refurbished Grade A"
+      },
+      "image": "assets/images/placeholders/demo/refurbished-computers-2.webp",
+      "description": "HP Refurbished Business i5 Grade A (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HP",
+      "condition": "refurbished"
+    },
+    {
+      "name": "Lenovo Refurbished Business i7 Grade A (Demo)",
+      "price": 15000,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Grade": "A",
+        "Condition grade": "A (demo)",
+        "Testing": "Basic hardware checks (sample)",
+        "Use case": "Office and learning",
+        "Brand": "Lenovo",
+        "Model": "Sample 102",
+        "Condition": "Refurbished Grade A"
+      },
+      "image": "assets/images/placeholders/demo/refurbished-computers-3.webp",
+      "description": "Lenovo Refurbished Business i7 Grade A (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Lenovo",
+      "condition": "refurbished"
+    },
+    {
+      "name": "Acer Refurbished Laptop 14-inch (Demo)",
+      "price": 22800,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Grade": "A",
+        "Condition grade": "A (demo)",
+        "Testing": "Basic hardware checks (sample)",
+        "Use case": "Office and learning",
+        "Brand": "Acer",
+        "Model": "Sample 103",
+        "Condition": "Refurbished Grade A"
+      },
+      "image": "assets/images/placeholders/demo/refurbished-computers-4.webp",
+      "description": "Acer Refurbished Laptop 14-inch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Acer",
+      "condition": "refurbished"
+    },
+    {
+      "name": "Fujitsu Refurbished Laptop 15-inch (Demo)",
+      "price": 19300,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Grade": "A",
+        "Condition grade": "A (demo)",
+        "Testing": "Basic hardware checks (sample)",
+        "Use case": "Office and learning",
+        "Brand": "Fujitsu",
+        "Model": "Sample 104",
+        "Condition": "Refurbished Grade A"
+      },
+      "image": "assets/images/placeholders/demo/refurbished-computers-5.webp",
+      "description": "Fujitsu Refurbished Laptop 15-inch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Fujitsu",
+      "condition": "refurbished"
+    },
+    {
+      "name": "Toshiba Refurbished Desktop SFF (Demo)",
+      "price": 28300,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Grade": "A",
+        "Condition grade": "A (demo)",
+        "Testing": "Basic hardware checks (sample)",
+        "Use case": "Office and learning",
+        "Brand": "Toshiba",
+        "Model": "Sample 105",
+        "Condition": "Refurbished Grade A"
+      },
+      "image": "assets/images/placeholders/demo/refurbished-computers-6.webp",
+      "description": "Toshiba Refurbished Desktop SFF (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Toshiba",
+      "condition": "refurbished"
+    },
+    {
+      "name": "Apple Refurbished Workstation (Demo)",
+      "price": 23500,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Grade": "A",
+        "Condition grade": "A (demo)",
+        "Testing": "Basic hardware checks (sample)",
+        "Use case": "Office and learning",
+        "Brand": "Apple",
+        "Model": "Sample 106",
+        "Condition": "Refurbished Grade A"
+      },
+      "image": "assets/images/placeholders/demo/refurbished-computers-7.webp",
+      "description": "Apple Refurbished Workstation (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Apple",
+      "condition": "refurbished"
+    },
+    {
+      "name": "ASUS Refurbished Mini PC (Demo)",
+      "price": 33800,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Grade": "A",
+        "Condition grade": "A (demo)",
+        "Testing": "Basic hardware checks (sample)",
+        "Use case": "Office and learning",
+        "Brand": "ASUS",
+        "Model": "Sample 107",
+        "Condition": "Refurbished Grade A"
+      },
+      "image": "assets/images/placeholders/demo/refurbished-computers-8.webp",
+      "description": "ASUS Refurbished Mini PC (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASUS",
+      "condition": "refurbished"
+    },
+    {
+      "name": "Microsoft Refurbished All-in-One (Demo)",
+      "price": 27700,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Grade": "A",
+        "Condition grade": "A (demo)",
+        "Testing": "Basic hardware checks (sample)",
+        "Use case": "Office and learning",
+        "Brand": "Microsoft",
+        "Model": "Sample 108",
+        "Condition": "Refurbished Grade A"
+      },
+      "image": "assets/images/placeholders/demo/refurbished-computers-9.webp",
+      "description": "Microsoft Refurbished All-in-One (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Microsoft",
+      "condition": "refurbished"
+    },
+    {
+      "name": "Samsung Refurbished Office PC (Demo)",
+      "price": 39300,
+      "specs": {
+        "RAM": "8 GB",
+        "Storage": "256 GB SSD",
+        "Grade": "A",
+        "Condition grade": "A (demo)",
+        "Testing": "Basic hardware checks (sample)",
+        "Use case": "Office and learning",
+        "Brand": "Samsung",
+        "Model": "Sample 109",
+        "Condition": "Refurbished Grade A"
+      },
+      "image": "assets/images/placeholders/demo/refurbished-computers-10.webp",
+      "description": "Samsung Refurbished Office PC (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Samsung",
+      "condition": "refurbished"
+    }
+  ],
+  "computer-components": [
+    {
+      "name": "ASUS PC Upgrade Kit (Demo)",
+      "price": 3600,
+      "specs": {
+        "Type": "Upgrade kit",
+        "Fit": "Desktop",
+        "Compatibility": "Check motherboard / system compatibility",
+        "Use case": "Desktop PC upgrade",
+        "Brand": "ASUS",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-components-1.webp",
+      "description": "ASUS PC Upgrade Kit (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASUS",
+      "condition": "new"
+    },
+    {
+      "name": "MSI CPU Cooling Kit (Demo)",
+      "price": 6000,
+      "specs": {
+        "Type": "Upgrade kit",
+        "Fit": "Desktop",
+        "Compatibility": "Check motherboard / system compatibility",
+        "Use case": "Desktop PC upgrade",
+        "Brand": "MSI",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-components-2.webp",
+      "description": "MSI CPU Cooling Kit (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "MSI",
+      "condition": "new"
+    },
+    {
+      "name": "Gigabyte Cabinet with PSU (Demo)",
+      "price": 5400,
+      "specs": {
+        "Type": "Upgrade kit",
+        "Fit": "Desktop",
+        "Compatibility": "Check motherboard / system compatibility",
+        "Use case": "Desktop PC upgrade",
+        "Brand": "Gigabyte",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-components-3.webp",
+      "description": "Gigabyte Cabinet with PSU (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Gigabyte",
+      "condition": "new"
+    },
+    {
+      "name": "ASRock Power Supply 650W (Demo)",
+      "price": 8200,
+      "specs": {
+        "Type": "Upgrade kit",
+        "Fit": "Desktop",
+        "Compatibility": "Check motherboard / system compatibility",
+        "Use case": "Desktop PC upgrade",
+        "Brand": "ASRock",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-components-4.webp",
+      "description": "ASRock Power Supply 650W (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASRock",
+      "condition": "new"
+    },
+    {
+      "name": "Corsair Air Cooler 120mm (Demo)",
+      "price": 7300,
+      "specs": {
+        "Type": "Upgrade kit",
+        "Fit": "Desktop",
+        "Compatibility": "Check motherboard / system compatibility",
+        "Use case": "Desktop PC upgrade",
+        "Brand": "Corsair",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-components-5.webp",
+      "description": "Corsair Air Cooler 120mm (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Corsair",
+      "condition": "new"
+    },
+    {
+      "name": "Kingston Liquid Cooler 240mm (Demo)",
+      "price": 10500,
+      "specs": {
+        "Type": "Upgrade kit",
+        "Fit": "Desktop",
+        "Compatibility": "Check motherboard / system compatibility",
+        "Use case": "Desktop PC upgrade",
+        "Brand": "Kingston",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-components-6.webp",
+      "description": "Kingston Liquid Cooler 240mm (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Kingston",
+      "condition": "new"
+    },
+    {
+      "name": "Crucial Gaming Cabinet (Demo)",
+      "price": 9100,
+      "specs": {
+        "Type": "Upgrade kit",
+        "Fit": "Desktop",
+        "Compatibility": "Check motherboard / system compatibility",
+        "Use case": "Desktop PC upgrade",
+        "Brand": "Crucial",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-components-7.webp",
+      "description": "Crucial Gaming Cabinet (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Crucial",
+      "condition": "new"
+    },
+    {
+      "name": "Zotac PC Fan Kit (Demo)",
+      "price": 12700,
+      "specs": {
+        "Type": "Upgrade kit",
+        "Fit": "Desktop",
+        "Compatibility": "Check motherboard / system compatibility",
+        "Use case": "Desktop PC upgrade",
+        "Brand": "Zotac",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-components-8.webp",
+      "description": "Zotac PC Fan Kit (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Zotac",
+      "condition": "new"
+    },
+    {
+      "name": "Sapphire Thermal Compound Kit (Demo)",
+      "price": 10900,
+      "specs": {
+        "Type": "Upgrade kit",
+        "Fit": "Desktop",
+        "Compatibility": "Check motherboard / system compatibility",
+        "Use case": "Desktop PC upgrade",
+        "Brand": "Sapphire",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-components-9.webp",
+      "description": "Sapphire Thermal Compound Kit (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Sapphire",
+      "condition": "new"
+    },
+    {
+      "name": "Cooler Master Expansion Card (Demo)",
+      "price": 15000,
+      "specs": {
+        "Type": "Upgrade kit",
+        "Fit": "Desktop",
+        "Compatibility": "Check motherboard / system compatibility",
+        "Use case": "Desktop PC upgrade",
+        "Brand": "Cooler Master",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-components-10.webp",
+      "description": "Cooler Master Expansion Card (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Cooler Master",
+      "condition": "new"
+    }
+  ],
+  "processors": [
+    {
+      "name": "Intel Core i3 Desktop Processor (Demo)",
+      "price": 8600,
+      "specs": {
+        "Clock": "3.5 GHz",
+        "Cooler": "Included",
+        "Socket": "Model dependent",
+        "Cooling": "Check compatible CPU cooler",
+        "Use case": "Desktop computing",
+        "Brand": "Intel",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/processors-1.webp",
+      "description": "Intel Core i3 Desktop Processor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Intel",
+      "condition": "new"
+    },
+    {
+      "name": "AMD Core i5 Desktop Processor (Demo)",
+      "price": 13900,
+      "specs": {
+        "Clock": "3.5 GHz",
+        "Cooler": "Included",
+        "Socket": "Model dependent",
+        "Cooling": "Check compatible CPU cooler",
+        "Use case": "Desktop computing",
+        "Brand": "AMD",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/processors-2.webp",
+      "description": "AMD Core i5 Desktop Processor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "AMD",
+      "condition": "new"
+    },
+    {
+      "name": "Intel Core i7 Desktop Processor (Demo)",
+      "price": 12200,
+      "specs": {
+        "Clock": "3.5 GHz",
+        "Cooler": "Included",
+        "Socket": "Model dependent",
+        "Cooling": "Check compatible CPU cooler",
+        "Use case": "Desktop computing",
+        "Brand": "Intel",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/processors-3.webp",
+      "description": "Intel Core i7 Desktop Processor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Intel",
+      "condition": "new"
+    },
+    {
+      "name": "AMD Core i9 Desktop Processor (Demo)",
+      "price": 18400,
+      "specs": {
+        "Clock": "3.5 GHz",
+        "Cooler": "Included",
+        "Socket": "Model dependent",
+        "Cooling": "Check compatible CPU cooler",
+        "Use case": "Desktop computing",
+        "Brand": "AMD",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/processors-4.webp",
+      "description": "AMD Core i9 Desktop Processor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "AMD",
+      "condition": "new"
+    },
+    {
+      "name": "Intel Ryzen 3 Processor (Demo)",
+      "price": 15700,
+      "specs": {
+        "Clock": "3.5 GHz",
+        "Cooler": "Included",
+        "Socket": "Model dependent",
+        "Cooling": "Check compatible CPU cooler",
+        "Use case": "Desktop computing",
+        "Brand": "Intel",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/processors-5.webp",
+      "description": "Intel Ryzen 3 Processor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Intel",
+      "condition": "new"
+    },
+    {
+      "name": "AMD Ryzen 5 Processor (Demo)",
+      "price": 23000,
+      "specs": {
+        "Clock": "3.5 GHz",
+        "Cooler": "Included",
+        "Socket": "Model dependent",
+        "Cooling": "Check compatible CPU cooler",
+        "Use case": "Desktop computing",
+        "Brand": "AMD",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/processors-6.webp",
+      "description": "AMD Ryzen 5 Processor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "AMD",
+      "condition": "new"
+    },
+    {
+      "name": "Intel Ryzen 7 Processor (Demo)",
+      "price": 19200,
+      "specs": {
+        "Clock": "3.5 GHz",
+        "Cooler": "Included",
+        "Socket": "Model dependent",
+        "Cooling": "Check compatible CPU cooler",
+        "Use case": "Desktop computing",
+        "Brand": "Intel",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/processors-7.webp",
+      "description": "Intel Ryzen 7 Processor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Intel",
+      "condition": "new"
+    },
+    {
+      "name": "AMD Ryzen 9 Processor (Demo)",
+      "price": 27500,
+      "specs": {
+        "Clock": "3.5 GHz",
+        "Cooler": "Included",
+        "Socket": "Model dependent",
+        "Cooling": "Check compatible CPU cooler",
+        "Use case": "Desktop computing",
+        "Brand": "AMD",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/processors-8.webp",
+      "description": "AMD Ryzen 9 Processor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "AMD",
+      "condition": "new"
+    },
+    {
+      "name": "Intel Entry Desktop CPU (Demo)",
+      "price": 22700,
+      "specs": {
+        "Clock": "3.5 GHz",
+        "Cooler": "Included",
+        "Socket": "Model dependent",
+        "Cooling": "Check compatible CPU cooler",
+        "Use case": "Desktop computing",
+        "Brand": "Intel",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/processors-9.webp",
+      "description": "Intel Entry Desktop CPU (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Intel",
+      "condition": "new"
+    },
+    {
+      "name": "AMD Performance Desktop CPU (Demo)",
+      "price": 32000,
+      "specs": {
+        "Clock": "3.5 GHz",
+        "Cooler": "Included",
+        "Socket": "Model dependent",
+        "Cooling": "Check compatible CPU cooler",
+        "Use case": "Desktop computing",
+        "Brand": "AMD",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/processors-10.webp",
+      "description": "AMD Performance Desktop CPU (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "AMD",
+      "condition": "new"
+    }
+  ],
+  "motherboards": [
+    {
+      "name": "ASUS H610 DDR4 Motherboard (Demo)",
+      "price": 5800,
+      "specs": {
+        "Memory": "DDR5",
+        "Slots": "M.2",
+        "Form factor": "ATX / Micro-ATX (demo)",
+        "Memory support": "Model dependent",
+        "Expansion": "PCIe slots (model dependent)",
+        "Brand": "ASUS",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/motherboards-1.webp",
+      "description": "ASUS H610 DDR4 Motherboard (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASUS",
+      "condition": "new"
+    },
+    {
+      "name": "MSI B760 DDR5 Motherboard (Demo)",
+      "price": 9400,
+      "specs": {
+        "Memory": "DDR5",
+        "Slots": "M.2",
+        "Form factor": "ATX / Micro-ATX (demo)",
+        "Memory support": "Model dependent",
+        "Expansion": "PCIe slots (model dependent)",
+        "Brand": "MSI",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/motherboards-2.webp",
+      "description": "MSI B760 DDR5 Motherboard (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "MSI",
+      "condition": "new"
+    },
+    {
+      "name": "Gigabyte B650 Wi-Fi Motherboard (Demo)",
+      "price": 8300,
+      "specs": {
+        "Memory": "DDR5",
+        "Slots": "M.2",
+        "Form factor": "ATX / Micro-ATX (demo)",
+        "Memory support": "Model dependent",
+        "Expansion": "PCIe slots (model dependent)",
+        "Brand": "Gigabyte",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/motherboards-3.webp",
+      "description": "Gigabyte B650 Wi-Fi Motherboard (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Gigabyte",
+      "condition": "new"
+    },
+    {
+      "name": "ASRock A520 Micro ATX Board (Demo)",
+      "price": 12600,
+      "specs": {
+        "Memory": "DDR5",
+        "Slots": "M.2",
+        "Form factor": "ATX / Micro-ATX (demo)",
+        "Memory support": "Model dependent",
+        "Expansion": "PCIe slots (model dependent)",
+        "Brand": "ASRock",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/motherboards-4.webp",
+      "description": "ASRock A520 Micro ATX Board (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASRock",
+      "condition": "new"
+    },
+    {
+      "name": "Biostar X670 ATX Motherboard (Demo)",
+      "price": 10900,
+      "specs": {
+        "Memory": "DDR5",
+        "Slots": "M.2",
+        "Form factor": "ATX / Micro-ATX (demo)",
+        "Memory support": "Model dependent",
+        "Expansion": "PCIe slots (model dependent)",
+        "Brand": "Biostar",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/motherboards-5.webp",
+      "description": "Biostar X670 ATX Motherboard (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Biostar",
+      "condition": "new"
+    },
+    {
+      "name": "ASUS B550 Gaming Board (Demo)",
+      "price": 15800,
+      "specs": {
+        "Memory": "DDR5",
+        "Slots": "M.2",
+        "Form factor": "ATX / Micro-ATX (demo)",
+        "Memory support": "Model dependent",
+        "Expansion": "PCIe slots (model dependent)",
+        "Brand": "ASUS",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/motherboards-6.webp",
+      "description": "ASUS B550 Gaming Board (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASUS",
+      "condition": "new"
+    },
+    {
+      "name": "MSI Z790 Performance Board (Demo)",
+      "price": 13400,
+      "specs": {
+        "Memory": "DDR5",
+        "Slots": "M.2",
+        "Form factor": "ATX / Micro-ATX (demo)",
+        "Memory support": "Model dependent",
+        "Expansion": "PCIe slots (model dependent)",
+        "Brand": "MSI",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/motherboards-7.webp",
+      "description": "MSI Z790 Performance Board (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "MSI",
+      "condition": "new"
+    },
+    {
+      "name": "Gigabyte A620 Budget Board (Demo)",
+      "price": 19100,
+      "specs": {
+        "Memory": "DDR5",
+        "Slots": "M.2",
+        "Form factor": "ATX / Micro-ATX (demo)",
+        "Memory support": "Model dependent",
+        "Expansion": "PCIe slots (model dependent)",
+        "Brand": "Gigabyte",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/motherboards-8.webp",
+      "description": "Gigabyte A620 Budget Board (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Gigabyte",
+      "condition": "new"
+    },
+    {
+      "name": "ASRock H510 Office Board (Demo)",
+      "price": 16000,
+      "specs": {
+        "Memory": "DDR5",
+        "Slots": "M.2",
+        "Form factor": "ATX / Micro-ATX (demo)",
+        "Memory support": "Model dependent",
+        "Expansion": "PCIe slots (model dependent)",
+        "Brand": "ASRock",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/motherboards-9.webp",
+      "description": "ASRock H510 Office Board (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASRock",
+      "condition": "new"
+    },
+    {
+      "name": "Biostar B450 Upgrade Board (Demo)",
+      "price": 22300,
+      "specs": {
+        "Memory": "DDR5",
+        "Slots": "M.2",
+        "Form factor": "ATX / Micro-ATX (demo)",
+        "Memory support": "Model dependent",
+        "Expansion": "PCIe slots (model dependent)",
+        "Brand": "Biostar",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/motherboards-10.webp",
+      "description": "Biostar B450 Upgrade Board (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Biostar",
+      "condition": "new"
+    }
+  ],
+  "ram": [
+    {
+      "name": "Kingston 8GB DDR4 Desktop RAM (Demo)",
+      "price": 1800,
+      "specs": {
+        "Form": "DIMM",
+        "Use": "Desktop",
+        "Memory type": "DDR4 / DDR5 (demo)",
+        "Compatibility": "Check motherboard support",
+        "Use case": "System memory upgrade",
+        "Brand": "Kingston",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ram-1.webp",
+      "description": "Kingston 8GB DDR4 Desktop RAM (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Kingston",
+      "condition": "new"
+    },
+    {
+      "name": "Corsair 16GB DDR4 Desktop RAM (Demo)",
+      "price": 3200,
+      "specs": {
+        "Form": "DIMM",
+        "Use": "Desktop",
+        "Memory type": "DDR4 / DDR5 (demo)",
+        "Compatibility": "Check motherboard support",
+        "Use case": "System memory upgrade",
+        "Brand": "Corsair",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ram-2.webp",
+      "description": "Corsair 16GB DDR4 Desktop RAM (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Corsair",
+      "condition": "new"
+    },
+    {
+      "name": "Crucial 32GB DDR4 Kit (Demo)",
+      "price": 3000,
+      "specs": {
+        "Form": "DIMM",
+        "Use": "Desktop",
+        "Memory type": "DDR4 / DDR5 (demo)",
+        "Compatibility": "Check motherboard support",
+        "Use case": "System memory upgrade",
+        "Brand": "Crucial",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ram-3.webp",
+      "description": "Crucial 32GB DDR4 Kit (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Crucial",
+      "condition": "new"
+    },
+    {
+      "name": "G.Skill 8GB DDR5 Module (Demo)",
+      "price": 4600,
+      "specs": {
+        "Form": "DIMM",
+        "Use": "Desktop",
+        "Memory type": "DDR4 / DDR5 (demo)",
+        "Compatibility": "Check motherboard support",
+        "Use case": "System memory upgrade",
+        "Brand": "G.Skill",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ram-4.webp",
+      "description": "G.Skill 8GB DDR5 Module (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "G.Skill",
+      "condition": "new"
+    },
+    {
+      "name": "ADATA 16GB DDR5 Kit (Demo)",
+      "price": 4300,
+      "specs": {
+        "Form": "DIMM",
+        "Use": "Desktop",
+        "Memory type": "DDR4 / DDR5 (demo)",
+        "Compatibility": "Check motherboard support",
+        "Use case": "System memory upgrade",
+        "Brand": "ADATA",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ram-5.webp",
+      "description": "ADATA 16GB DDR5 Kit (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ADATA",
+      "condition": "new"
+    },
+    {
+      "name": "TeamGroup 32GB DDR5 Kit (Demo)",
+      "price": 6000,
+      "specs": {
+        "Form": "DIMM",
+        "Use": "Desktop",
+        "Memory type": "DDR4 / DDR5 (demo)",
+        "Compatibility": "Check motherboard support",
+        "Use case": "System memory upgrade",
+        "Brand": "TeamGroup",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ram-6.webp",
+      "description": "TeamGroup 32GB DDR5 Kit (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "TeamGroup",
+      "condition": "new"
+    },
+    {
+      "name": "Kingston Laptop 8GB DDR4 RAM (Demo)",
+      "price": 5500,
+      "specs": {
+        "Form": "DIMM",
+        "Use": "Desktop",
+        "Memory type": "DDR4 / DDR5 (demo)",
+        "Compatibility": "Check motherboard support",
+        "Use case": "System memory upgrade",
+        "Brand": "Kingston",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ram-7.webp",
+      "description": "Kingston Laptop 8GB DDR4 RAM (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Kingston",
+      "condition": "new"
+    },
+    {
+      "name": "Corsair Laptop 16GB DDR4 RAM (Demo)",
+      "price": 7500,
+      "specs": {
+        "Form": "DIMM",
+        "Use": "Desktop",
+        "Memory type": "DDR4 / DDR5 (demo)",
+        "Compatibility": "Check motherboard support",
+        "Use case": "System memory upgrade",
+        "Brand": "Corsair",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ram-8.webp",
+      "description": "Corsair Laptop 16GB DDR4 RAM (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Corsair",
+      "condition": "new"
+    },
+    {
+      "name": "Crucial Laptop DDR5 16GB (Demo)",
+      "price": 6700,
+      "specs": {
+        "Form": "DIMM",
+        "Use": "Desktop",
+        "Memory type": "DDR4 / DDR5 (demo)",
+        "Compatibility": "Check motherboard support",
+        "Use case": "System memory upgrade",
+        "Brand": "Crucial",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ram-9.webp",
+      "description": "Crucial Laptop DDR5 16GB (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Crucial",
+      "condition": "new"
+    },
+    {
+      "name": "G.Skill Performance RAM Kit (Demo)",
+      "price": 8900,
+      "specs": {
+        "Form": "DIMM",
+        "Use": "Desktop",
+        "Memory type": "DDR4 / DDR5 (demo)",
+        "Compatibility": "Check motherboard support",
+        "Use case": "System memory upgrade",
+        "Brand": "G.Skill",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ram-10.webp",
+      "description": "G.Skill Performance RAM Kit (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "G.Skill",
+      "condition": "new"
+    }
+  ],
+  "graphics-cards": [
+    {
+      "name": "NVIDIA GeForce RTX Entry GPU (Demo)",
+      "price": 20200,
+      "specs": {
+        "Memory type": "GDDR6",
+        "Ports": "HDMI, DisplayPort",
+        "Interface": "PCI Express (demo)",
+        "Cooling": "Active cooling (model dependent)",
+        "Use case": "Graphics and display",
+        "Brand": "NVIDIA",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/graphics-cards-1.webp",
+      "description": "NVIDIA GeForce RTX Entry GPU (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "NVIDIA",
+      "condition": "new"
+    },
+    {
+      "name": "AMD GeForce RTX Gaming GPU (Demo)",
+      "price": 32100,
+      "specs": {
+        "Memory type": "GDDR6",
+        "Ports": "HDMI, DisplayPort",
+        "Interface": "PCI Express (demo)",
+        "Cooling": "Active cooling (model dependent)",
+        "Use case": "Graphics and display",
+        "Brand": "AMD",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/graphics-cards-2.webp",
+      "description": "AMD GeForce RTX Gaming GPU (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "AMD",
+      "condition": "new"
+    },
+    {
+      "name": "ASUS GeForce RTX Creator GPU (Demo)",
+      "price": 27500,
+      "specs": {
+        "Memory type": "GDDR6",
+        "Ports": "HDMI, DisplayPort",
+        "Interface": "PCI Express (demo)",
+        "Cooling": "Active cooling (model dependent)",
+        "Use case": "Graphics and display",
+        "Brand": "ASUS",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/graphics-cards-3.webp",
+      "description": "ASUS GeForce RTX Creator GPU (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASUS",
+      "condition": "new"
+    },
+    {
+      "name": "MSI Radeon RX Gaming GPU (Demo)",
+      "price": 41800,
+      "specs": {
+        "Memory type": "GDDR6",
+        "Ports": "HDMI, DisplayPort",
+        "Interface": "PCI Express (demo)",
+        "Cooling": "Active cooling (model dependent)",
+        "Use case": "Graphics and display",
+        "Brand": "MSI",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/graphics-cards-4.webp",
+      "description": "MSI Radeon RX Gaming GPU (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "MSI",
+      "condition": "new"
+    },
+    {
+      "name": "Gigabyte Radeon RX 8GB GPU (Demo)",
+      "price": 34900,
+      "specs": {
+        "Memory type": "GDDR6",
+        "Ports": "HDMI, DisplayPort",
+        "Interface": "PCI Express (demo)",
+        "Cooling": "Active cooling (model dependent)",
+        "Use case": "Graphics and display",
+        "Brand": "Gigabyte",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/graphics-cards-5.webp",
+      "description": "Gigabyte Radeon RX 8GB GPU (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Gigabyte",
+      "condition": "new"
+    },
+    {
+      "name": "Zotac Dual Fan Graphics Card (Demo)",
+      "price": 51500,
+      "specs": {
+        "Memory type": "GDDR6",
+        "Ports": "HDMI, DisplayPort",
+        "Interface": "PCI Express (demo)",
+        "Cooling": "Active cooling (model dependent)",
+        "Use case": "Graphics and display",
+        "Brand": "Zotac",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/graphics-cards-6.webp",
+      "description": "Zotac Dual Fan Graphics Card (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Zotac",
+      "condition": "new"
+    },
+    {
+      "name": "Sapphire Triple Fan Graphics Card (Demo)",
+      "price": 42200,
+      "specs": {
+        "Memory type": "GDDR6",
+        "Ports": "HDMI, DisplayPort",
+        "Interface": "PCI Express (demo)",
+        "Cooling": "Active cooling (model dependent)",
+        "Use case": "Graphics and display",
+        "Brand": "Sapphire",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/graphics-cards-7.webp",
+      "description": "Sapphire Triple Fan Graphics Card (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Sapphire",
+      "condition": "new"
+    },
+    {
+      "name": "Galax Compact Graphics Card (Demo)",
+      "price": 61200,
+      "specs": {
+        "Memory type": "GDDR6",
+        "Ports": "HDMI, DisplayPort",
+        "Interface": "PCI Express (demo)",
+        "Cooling": "Active cooling (model dependent)",
+        "Use case": "Graphics and display",
+        "Brand": "Galax",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/graphics-cards-8.webp",
+      "description": "Galax Compact Graphics Card (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Galax",
+      "condition": "new"
+    },
+    {
+      "name": "NVIDIA Workstation Graphics Card (Demo)",
+      "price": 49600,
+      "specs": {
+        "Memory type": "GDDR6",
+        "Ports": "HDMI, DisplayPort",
+        "Interface": "PCI Express (demo)",
+        "Cooling": "Active cooling (model dependent)",
+        "Use case": "Graphics and display",
+        "Brand": "NVIDIA",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/graphics-cards-9.webp",
+      "description": "NVIDIA Workstation Graphics Card (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "NVIDIA",
+      "condition": "new"
+    },
+    {
+      "name": "AMD Budget Graphics Card (Demo)",
+      "price": 70900,
+      "specs": {
+        "Memory type": "GDDR6",
+        "Ports": "HDMI, DisplayPort",
+        "Interface": "PCI Express (demo)",
+        "Cooling": "Active cooling (model dependent)",
+        "Use case": "Graphics and display",
+        "Brand": "AMD",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/graphics-cards-10.webp",
+      "description": "AMD Budget Graphics Card (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "AMD",
+      "condition": "new"
+    }
+  ],
+  "ssd-hdd": [
+    {
+      "name": "Samsung 256GB SATA SSD (Demo)",
+      "price": 2500,
+      "specs": {
+        "Interface": "SATA / NVMe",
+        "Use case": "Storage expansion",
+        "Compatibility": "Check available drive slot",
+        "Brand": "Samsung",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ssd-hdd-1.webp",
+      "description": "Samsung 256GB SATA SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Samsung",
+      "condition": "new"
+    },
+    {
+      "name": "WD 512GB NVMe SSD (Demo)",
+      "price": 4300,
+      "specs": {
+        "Interface": "SATA / NVMe",
+        "Use case": "Storage expansion",
+        "Compatibility": "Check available drive slot",
+        "Brand": "WD",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ssd-hdd-2.webp",
+      "description": "WD 512GB NVMe SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "WD",
+      "condition": "new"
+    },
+    {
+      "name": "Seagate 1TB NVMe SSD (Demo)",
+      "price": 4000,
+      "specs": {
+        "Interface": "SATA / NVMe",
+        "Use case": "Storage expansion",
+        "Compatibility": "Check available drive slot",
+        "Brand": "Seagate",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ssd-hdd-3.webp",
+      "description": "Seagate 1TB NVMe SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Seagate",
+      "condition": "new"
+    },
+    {
+      "name": "Kingston 2TB NVMe SSD (Demo)",
+      "price": 6100,
+      "specs": {
+        "Interface": "SATA / NVMe",
+        "Use case": "Storage expansion",
+        "Compatibility": "Check available drive slot",
+        "Brand": "Kingston",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ssd-hdd-4.webp",
+      "description": "Kingston 2TB NVMe SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Kingston",
+      "condition": "new"
+    },
+    {
+      "name": "Crucial 1TB Desktop HDD (Demo)",
+      "price": 5500,
+      "specs": {
+        "Interface": "SATA / NVMe",
+        "Use case": "Storage expansion",
+        "Compatibility": "Check available drive slot",
+        "Brand": "Crucial",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ssd-hdd-5.webp",
+      "description": "Crucial 1TB Desktop HDD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Crucial",
+      "condition": "new"
+    },
+    {
+      "name": "SanDisk 2TB Desktop HDD (Demo)",
+      "price": 7800,
+      "specs": {
+        "Interface": "SATA / NVMe",
+        "Use case": "Storage expansion",
+        "Compatibility": "Check available drive slot",
+        "Brand": "SanDisk",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ssd-hdd-6.webp",
+      "description": "SanDisk 2TB Desktop HDD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "SanDisk",
+      "condition": "new"
+    },
+    {
+      "name": "ADATA 4TB Surveillance HDD (Demo)",
+      "price": 6900,
+      "specs": {
+        "Interface": "SATA / NVMe",
+        "Use case": "Storage expansion",
+        "Compatibility": "Check available drive slot",
+        "Brand": "ADATA",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ssd-hdd-7.webp",
+      "description": "ADATA 4TB Surveillance HDD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ADATA",
+      "condition": "new"
+    },
+    {
+      "name": "Toshiba Portable 1TB SSD (Demo)",
+      "price": 9600,
+      "specs": {
+        "Interface": "SATA / NVMe",
+        "Use case": "Storage expansion",
+        "Compatibility": "Check available drive slot",
+        "Brand": "Toshiba",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ssd-hdd-8.webp",
+      "description": "Toshiba Portable 1TB SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Toshiba",
+      "condition": "new"
+    },
+    {
+      "name": "Samsung M.2 Gen4 SSD (Demo)",
+      "price": 8400,
+      "specs": {
+        "Interface": "SATA / NVMe",
+        "Use case": "Storage expansion",
+        "Compatibility": "Check available drive slot",
+        "Brand": "Samsung",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ssd-hdd-9.webp",
+      "description": "Samsung M.2 Gen4 SSD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Samsung",
+      "condition": "new"
+    },
+    {
+      "name": "WD External 2TB HDD (Demo)",
+      "price": 11400,
+      "specs": {
+        "Interface": "SATA / NVMe",
+        "Use case": "Storage expansion",
+        "Compatibility": "Check available drive slot",
+        "Brand": "WD",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ssd-hdd-10.webp",
+      "description": "WD External 2TB HDD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "WD",
+      "condition": "new"
+    }
+  ],
+  "monitors": [
+    {
+      "name": "Dell 22-inch Full HD Monitor (Demo)",
+      "price": 6500,
+      "specs": {
+        "Panel": "IPS",
+        "Ports": "HDMI",
+        "Refresh rate": "Model dependent",
+        "Brand": "Dell",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/monitors-1.webp",
+      "description": "Dell 22-inch Full HD Monitor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "new"
+    },
+    {
+      "name": "HP 24-inch IPS Monitor (Demo)",
+      "price": 10500,
+      "specs": {
+        "Panel": "IPS",
+        "Ports": "HDMI",
+        "Refresh rate": "Model dependent",
+        "Brand": "HP",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/monitors-2.webp",
+      "description": "HP 24-inch IPS Monitor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HP",
+      "condition": "new"
+    },
+    {
+      "name": "LG 27-inch QHD Monitor (Demo)",
+      "price": 9300,
+      "specs": {
+        "Panel": "IPS",
+        "Ports": "HDMI",
+        "Refresh rate": "Model dependent",
+        "Brand": "LG",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/monitors-3.webp",
+      "description": "LG 27-inch QHD Monitor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "LG",
+      "condition": "new"
+    },
+    {
+      "name": "Samsung 32-inch 4K Monitor (Demo)",
+      "price": 14100,
+      "specs": {
+        "Panel": "IPS",
+        "Ports": "HDMI",
+        "Refresh rate": "Model dependent",
+        "Brand": "Samsung",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/monitors-4.webp",
+      "description": "Samsung 32-inch 4K Monitor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Samsung",
+      "condition": "new"
+    },
+    {
+      "name": "Acer 24-inch Gaming Monitor (Demo)",
+      "price": 12100,
+      "specs": {
+        "Panel": "IPS",
+        "Ports": "HDMI",
+        "Refresh rate": "Model dependent",
+        "Brand": "Acer",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/monitors-5.webp",
+      "description": "Acer 24-inch Gaming Monitor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Acer",
+      "condition": "new"
+    },
+    {
+      "name": "ASUS 27-inch Gaming Monitor (Demo)",
+      "price": 17600,
+      "specs": {
+        "Panel": "IPS",
+        "Ports": "HDMI",
+        "Refresh rate": "Model dependent",
+        "Brand": "ASUS",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/monitors-6.webp",
+      "description": "ASUS 27-inch Gaming Monitor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASUS",
+      "condition": "new"
+    },
+    {
+      "name": "BenQ 21.5-inch Office Monitor (Demo)",
+      "price": 14900,
+      "specs": {
+        "Panel": "IPS",
+        "Ports": "HDMI",
+        "Refresh rate": "Model dependent",
+        "Brand": "BenQ",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/monitors-7.webp",
+      "description": "BenQ 21.5-inch Office Monitor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "BenQ",
+      "condition": "new"
+    },
+    {
+      "name": "ViewSonic Curved 27-inch Monitor (Demo)",
+      "price": 21200,
+      "specs": {
+        "Panel": "IPS",
+        "Ports": "HDMI",
+        "Refresh rate": "Model dependent",
+        "Brand": "ViewSonic",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/monitors-8.webp",
+      "description": "ViewSonic Curved 27-inch Monitor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ViewSonic",
+      "condition": "new"
+    },
+    {
+      "name": "MSI Portable USB-C Monitor (Demo)",
+      "price": 17700,
+      "specs": {
+        "Panel": "IPS",
+        "Ports": "HDMI",
+        "Refresh rate": "Model dependent",
+        "Brand": "MSI",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/monitors-9.webp",
+      "description": "MSI Portable USB-C Monitor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "MSI",
+      "condition": "new"
+    },
+    {
+      "name": "Dell Professional Colour Monitor (Demo)",
+      "price": 24700,
+      "specs": {
+        "Panel": "IPS",
+        "Ports": "HDMI",
+        "Refresh rate": "Model dependent",
+        "Brand": "Dell",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/monitors-10.webp",
+      "description": "Dell Professional Colour Monitor (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "new"
+    }
+  ],
+  "printers": [
+    {
+      "name": "HP Mono Laser Printer (Demo)",
+      "price": 7900,
+      "specs": {
+        "Functions": "Print, scan, copy",
+        "Wi-Fi": "Yes",
+        "Print type": "Inkjet / Laser (demo)",
+        "Connectivity": "USB / Wi-Fi (model dependent)",
+        "Use case": "Home and office printing",
+        "Brand": "HP",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/printers-1.webp",
+      "description": "HP Mono Laser Printer (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HP",
+      "condition": "new"
+    },
+    {
+      "name": "Canon Colour Ink Tank Printer (Demo)",
+      "price": 12800,
+      "specs": {
+        "Functions": "Print, scan, copy",
+        "Wi-Fi": "Yes",
+        "Print type": "Inkjet / Laser (demo)",
+        "Connectivity": "USB / Wi-Fi (model dependent)",
+        "Use case": "Home and office printing",
+        "Brand": "Canon",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/printers-2.webp",
+      "description": "Canon Colour Ink Tank Printer (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Canon",
+      "condition": "new"
+    },
+    {
+      "name": "Epson Wireless Inkjet Printer (Demo)",
+      "price": 11200,
+      "specs": {
+        "Functions": "Print, scan, copy",
+        "Wi-Fi": "Yes",
+        "Print type": "Inkjet / Laser (demo)",
+        "Connectivity": "USB / Wi-Fi (model dependent)",
+        "Use case": "Home and office printing",
+        "Brand": "Epson",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/printers-3.webp",
+      "description": "Epson Wireless Inkjet Printer (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Epson",
+      "condition": "new"
+    },
+    {
+      "name": "Brother Multifunction Laser Printer (Demo)",
+      "price": 17000,
+      "specs": {
+        "Functions": "Print, scan, copy",
+        "Wi-Fi": "Yes",
+        "Print type": "Inkjet / Laser (demo)",
+        "Connectivity": "USB / Wi-Fi (model dependent)",
+        "Use case": "Home and office printing",
+        "Brand": "Brother",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/printers-4.webp",
+      "description": "Brother Multifunction Laser Printer (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Brother",
+      "condition": "new"
+    },
+    {
+      "name": "Pantum Duplex Office Printer (Demo)",
+      "price": 14500,
+      "specs": {
+        "Functions": "Print, scan, copy",
+        "Wi-Fi": "Yes",
+        "Print type": "Inkjet / Laser (demo)",
+        "Connectivity": "USB / Wi-Fi (model dependent)",
+        "Use case": "Home and office printing",
+        "Brand": "Pantum",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/printers-5.webp",
+      "description": "Pantum Duplex Office Printer (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Pantum",
+      "condition": "new"
+    },
+    {
+      "name": "Ricoh Compact Home Printer (Demo)",
+      "price": 21200,
+      "specs": {
+        "Functions": "Print, scan, copy",
+        "Wi-Fi": "Yes",
+        "Print type": "Inkjet / Laser (demo)",
+        "Connectivity": "USB / Wi-Fi (model dependent)",
+        "Use case": "Home and office printing",
+        "Brand": "Ricoh",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/printers-6.webp",
+      "description": "Ricoh Compact Home Printer (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Ricoh",
+      "condition": "new"
+    },
+    {
+      "name": "HP Business Network Printer (Demo)",
+      "price": 17700,
+      "specs": {
+        "Functions": "Print, scan, copy",
+        "Wi-Fi": "Yes",
+        "Print type": "Inkjet / Laser (demo)",
+        "Connectivity": "USB / Wi-Fi (model dependent)",
+        "Use case": "Home and office printing",
+        "Brand": "HP",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/printers-7.webp",
+      "description": "HP Business Network Printer (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HP",
+      "condition": "new"
+    },
+    {
+      "name": "Canon A4 Document Scanner (Demo)",
+      "price": 25400,
+      "specs": {
+        "Functions": "Print, scan, copy",
+        "Wi-Fi": "Yes",
+        "Print type": "Inkjet / Laser (demo)",
+        "Connectivity": "USB / Wi-Fi (model dependent)",
+        "Use case": "Home and office printing",
+        "Brand": "Canon",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/printers-8.webp",
+      "description": "Canon A4 Document Scanner (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Canon",
+      "condition": "new"
+    },
+    {
+      "name": "Epson Thermal Label Printer (Demo)",
+      "price": 21000,
+      "specs": {
+        "Functions": "Print, scan, copy",
+        "Wi-Fi": "Yes",
+        "Print type": "Inkjet / Laser (demo)",
+        "Connectivity": "USB / Wi-Fi (model dependent)",
+        "Use case": "Home and office printing",
+        "Brand": "Epson",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/printers-9.webp",
+      "description": "Epson Thermal Label Printer (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Epson",
+      "condition": "new"
+    },
+    {
+      "name": "Brother High Volume Printer (Demo)",
+      "price": 29600,
+      "specs": {
+        "Functions": "Print, scan, copy",
+        "Wi-Fi": "Yes",
+        "Print type": "Inkjet / Laser (demo)",
+        "Connectivity": "USB / Wi-Fi (model dependent)",
+        "Use case": "Home and office printing",
+        "Brand": "Brother",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/printers-10.webp",
+      "description": "Brother High Volume Printer (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Brother",
+      "condition": "new"
+    }
+  ],
+  "networking-products": [
+    {
+      "name": "TP-Link Gigabit 8-Port Switch (Demo)",
+      "price": 1400,
+      "specs": {
+        "Speed": "Gigabit",
+        "Connectivity": "Ethernet / Wi-Fi (model dependent)",
+        "Use case": "Home and office networks",
+        "Setup": "Configuration may be required",
+        "Brand": "TP-Link",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/networking-products-1.webp",
+      "description": "TP-Link Gigabit 8-Port Switch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "TP-Link",
+      "condition": "new"
+    },
+    {
+      "name": "D-Link 16-Port Network Switch (Demo)",
+      "price": 2600,
+      "specs": {
+        "Speed": "Gigabit",
+        "Connectivity": "Ethernet / Wi-Fi (model dependent)",
+        "Use case": "Home and office networks",
+        "Setup": "Configuration may be required",
+        "Brand": "D-Link",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/networking-products-2.webp",
+      "description": "D-Link 16-Port Network Switch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "D-Link",
+      "condition": "new"
+    },
+    {
+      "name": "Cisco 24-Port Managed Switch (Demo)",
+      "price": 2600,
+      "specs": {
+        "Speed": "Gigabit",
+        "Connectivity": "Ethernet / Wi-Fi (model dependent)",
+        "Use case": "Home and office networks",
+        "Setup": "Configuration may be required",
+        "Brand": "Cisco",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/networking-products-3.webp",
+      "description": "Cisco 24-Port Managed Switch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Cisco",
+      "condition": "new"
+    },
+    {
+      "name": "Ubiquiti Dual Band Access Point (Demo)",
+      "price": 3900,
+      "specs": {
+        "Speed": "Gigabit",
+        "Connectivity": "Ethernet / Wi-Fi (model dependent)",
+        "Use case": "Home and office networks",
+        "Setup": "Configuration may be required",
+        "Brand": "Ubiquiti",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/networking-products-4.webp",
+      "description": "Ubiquiti Dual Band Access Point (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Ubiquiti",
+      "condition": "new"
+    },
+    {
+      "name": "Netgear Wi-Fi 6 Access Point (Demo)",
+      "price": 3700,
+      "specs": {
+        "Speed": "Gigabit",
+        "Connectivity": "Ethernet / Wi-Fi (model dependent)",
+        "Use case": "Home and office networks",
+        "Setup": "Configuration may be required",
+        "Brand": "Netgear",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/networking-products-5.webp",
+      "description": "Netgear Wi-Fi 6 Access Point (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Netgear",
+      "condition": "new"
+    },
+    {
+      "name": "Tenda PoE Network Switch (Demo)",
+      "price": 5100,
+      "specs": {
+        "Speed": "Gigabit",
+        "Connectivity": "Ethernet / Wi-Fi (model dependent)",
+        "Use case": "Home and office networks",
+        "Setup": "Configuration may be required",
+        "Brand": "Tenda",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/networking-products-6.webp",
+      "description": "Tenda PoE Network Switch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Tenda",
+      "condition": "new"
+    },
+    {
+      "name": "MikroTik Outdoor Access Point (Demo)",
+      "price": 4800,
+      "specs": {
+        "Speed": "Gigabit",
+        "Connectivity": "Ethernet / Wi-Fi (model dependent)",
+        "Use case": "Home and office networks",
+        "Setup": "Configuration may be required",
+        "Brand": "MikroTik",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/networking-products-7.webp",
+      "description": "MikroTik Outdoor Access Point (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "MikroTik",
+      "condition": "new"
+    },
+    {
+      "name": "Aruba Network Firewall Appliance (Demo)",
+      "price": 6400,
+      "specs": {
+        "Speed": "Gigabit",
+        "Connectivity": "Ethernet / Wi-Fi (model dependent)",
+        "Use case": "Home and office networks",
+        "Setup": "Configuration may be required",
+        "Brand": "Aruba",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/networking-products-8.webp",
+      "description": "Aruba Network Firewall Appliance (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Aruba",
+      "condition": "new"
+    },
+    {
+      "name": "TP-Link SFP Media Converter (Demo)",
+      "price": 5900,
+      "specs": {
+        "Speed": "Gigabit",
+        "Connectivity": "Ethernet / Wi-Fi (model dependent)",
+        "Use case": "Home and office networks",
+        "Setup": "Configuration may be required",
+        "Brand": "TP-Link",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/networking-products-9.webp",
+      "description": "TP-Link SFP Media Converter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "TP-Link",
+      "condition": "new"
+    },
+    {
+      "name": "D-Link Gigabit Network Adapter (Demo)",
+      "price": 7700,
+      "specs": {
+        "Speed": "Gigabit",
+        "Connectivity": "Ethernet / Wi-Fi (model dependent)",
+        "Use case": "Home and office networks",
+        "Setup": "Configuration may be required",
+        "Brand": "D-Link",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/networking-products-10.webp",
+      "description": "D-Link Gigabit Network Adapter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "D-Link",
+      "condition": "new"
+    }
+  ],
+  "routers-switches": [
+    {
+      "name": "TP-Link Dual Band Wi-Fi Router (Demo)",
+      "price": 1600,
+      "specs": {
+        "Ports": "Gigabit",
+        "Management": "Web interface (model dependent)",
+        "Use case": "LAN and internet connectivity",
+        "Brand": "TP-Link",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/routers-switches-1.webp",
+      "description": "TP-Link Dual Band Wi-Fi Router (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "TP-Link",
+      "condition": "new"
+    },
+    {
+      "name": "Cisco Wi-Fi 6 Router (Demo)",
+      "price": 2800,
+      "specs": {
+        "Ports": "Gigabit",
+        "Management": "Web interface (model dependent)",
+        "Use case": "LAN and internet connectivity",
+        "Brand": "Cisco",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/routers-switches-2.webp",
+      "description": "Cisco Wi-Fi 6 Router (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Cisco",
+      "condition": "new"
+    },
+    {
+      "name": "D-Link Gigabit 4G Router (Demo)",
+      "price": 2700,
+      "specs": {
+        "Ports": "Gigabit",
+        "Management": "Web interface (model dependent)",
+        "Use case": "LAN and internet connectivity",
+        "Brand": "D-Link",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/routers-switches-3.webp",
+      "description": "D-Link Gigabit 4G Router (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "D-Link",
+      "condition": "new"
+    },
+    {
+      "name": "Netgear 8-Port Gigabit Switch (Demo)",
+      "price": 4200,
+      "specs": {
+        "Ports": "Gigabit",
+        "Management": "Web interface (model dependent)",
+        "Use case": "LAN and internet connectivity",
+        "Brand": "Netgear",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/routers-switches-4.webp",
+      "description": "Netgear 8-Port Gigabit Switch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Netgear",
+      "condition": "new"
+    },
+    {
+      "name": "Tenda 16-Port PoE Switch (Demo)",
+      "price": 3900,
+      "specs": {
+        "Ports": "Gigabit",
+        "Management": "Web interface (model dependent)",
+        "Use case": "LAN and internet connectivity",
+        "Brand": "Tenda",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/routers-switches-5.webp",
+      "description": "Tenda 16-Port PoE Switch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Tenda",
+      "condition": "new"
+    },
+    {
+      "name": "MikroTik 24-Port Managed Switch (Demo)",
+      "price": 5500,
+      "specs": {
+        "Ports": "Gigabit",
+        "Management": "Web interface (model dependent)",
+        "Use case": "LAN and internet connectivity",
+        "Brand": "MikroTik",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/routers-switches-6.webp",
+      "description": "MikroTik 24-Port Managed Switch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "MikroTik",
+      "condition": "new"
+    },
+    {
+      "name": "Ubiquiti Mesh Wi-Fi System (Demo)",
+      "price": 5100,
+      "specs": {
+        "Ports": "Gigabit",
+        "Management": "Web interface (model dependent)",
+        "Use case": "LAN and internet connectivity",
+        "Brand": "Ubiquiti",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/routers-switches-7.webp",
+      "description": "Ubiquiti Mesh Wi-Fi System (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Ubiquiti",
+      "condition": "new"
+    },
+    {
+      "name": "Aruba Business VPN Router (Demo)",
+      "price": 6900,
+      "specs": {
+        "Ports": "Gigabit",
+        "Management": "Web interface (model dependent)",
+        "Use case": "LAN and internet connectivity",
+        "Brand": "Aruba",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/routers-switches-8.webp",
+      "description": "Aruba Business VPN Router (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Aruba",
+      "condition": "new"
+    },
+    {
+      "name": "TP-Link Outdoor Wireless Bridge (Demo)",
+      "price": 6200,
+      "specs": {
+        "Ports": "Gigabit",
+        "Management": "Web interface (model dependent)",
+        "Use case": "LAN and internet connectivity",
+        "Brand": "TP-Link",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/routers-switches-9.webp",
+      "description": "TP-Link Outdoor Wireless Bridge (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "TP-Link",
+      "condition": "new"
+    },
+    {
+      "name": "Cisco Compact Smart Switch (Demo)",
+      "price": 8200,
+      "specs": {
+        "Ports": "Gigabit",
+        "Management": "Web interface (model dependent)",
+        "Use case": "LAN and internet connectivity",
+        "Brand": "Cisco",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/routers-switches-10.webp",
+      "description": "Cisco Compact Smart Switch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Cisco",
+      "condition": "new"
+    }
+  ],
+  "wi-fi-adapters": [
+    {
+      "name": "TP-Link USB Wi-Fi N Adapter (Demo)",
+      "price": 500,
+      "specs": {
+        "Interface": "USB",
+        "Wireless standard": "Model dependent",
+        "Compatibility": "Check operating system",
+        "Brand": "TP-Link",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/wi-fi-adapters-1.webp",
+      "description": "TP-Link USB Wi-Fi N Adapter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "TP-Link",
+      "condition": "new"
+    },
+    {
+      "name": "D-Link USB Dual Band Adapter (Demo)",
+      "price": 1100,
+      "specs": {
+        "Interface": "USB",
+        "Wireless standard": "Model dependent",
+        "Compatibility": "Check operating system",
+        "Brand": "D-Link",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/wi-fi-adapters-2.webp",
+      "description": "D-Link USB Dual Band Adapter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "D-Link",
+      "condition": "new"
+    },
+    {
+      "name": "Netgear Wi-Fi 6 USB Adapter (Demo)",
+      "price": 1300,
+      "specs": {
+        "Interface": "USB",
+        "Wireless standard": "Model dependent",
+        "Compatibility": "Check operating system",
+        "Brand": "Netgear",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/wi-fi-adapters-3.webp",
+      "description": "Netgear Wi-Fi 6 USB Adapter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Netgear",
+      "condition": "new"
+    },
+    {
+      "name": "Tenda PCIe Wi-Fi Card (Demo)",
+      "price": 2000,
+      "specs": {
+        "Interface": "USB",
+        "Wireless standard": "Model dependent",
+        "Compatibility": "Check operating system",
+        "Brand": "Tenda",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/wi-fi-adapters-4.webp",
+      "description": "Tenda PCIe Wi-Fi Card (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Tenda",
+      "condition": "new"
+    },
+    {
+      "name": "ASUS Nano Wi-Fi Adapter (Demo)",
+      "price": 2100,
+      "specs": {
+        "Interface": "USB",
+        "Wireless standard": "Model dependent",
+        "Compatibility": "Check operating system",
+        "Brand": "ASUS",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/wi-fi-adapters-5.webp",
+      "description": "ASUS Nano Wi-Fi Adapter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ASUS",
+      "condition": "new"
+    },
+    {
+      "name": "Mercusys Bluetooth Wi-Fi Combo (Demo)",
+      "price": 2800,
+      "specs": {
+        "Interface": "USB",
+        "Wireless standard": "Model dependent",
+        "Compatibility": "Check operating system",
+        "Brand": "Mercusys",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/wi-fi-adapters-6.webp",
+      "description": "Mercusys Bluetooth Wi-Fi Combo (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Mercusys",
+      "condition": "new"
+    },
+    {
+      "name": "TP-Link High Gain Wi-Fi Adapter (Demo)",
+      "price": 2900,
+      "specs": {
+        "Interface": "USB",
+        "Wireless standard": "Model dependent",
+        "Compatibility": "Check operating system",
+        "Brand": "TP-Link",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/wi-fi-adapters-7.webp",
+      "description": "TP-Link High Gain Wi-Fi Adapter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "TP-Link",
+      "condition": "new"
+    },
+    {
+      "name": "D-Link AC1200 USB Adapter (Demo)",
+      "price": 3700,
+      "specs": {
+        "Interface": "USB",
+        "Wireless standard": "Model dependent",
+        "Compatibility": "Check operating system",
+        "Brand": "D-Link",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/wi-fi-adapters-8.webp",
+      "description": "D-Link AC1200 USB Adapter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "D-Link",
+      "condition": "new"
+    },
+    {
+      "name": "Netgear AX1800 PCIe Adapter (Demo)",
+      "price": 3700,
+      "specs": {
+        "Interface": "USB",
+        "Wireless standard": "Model dependent",
+        "Compatibility": "Check operating system",
+        "Brand": "Netgear",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/wi-fi-adapters-9.webp",
+      "description": "Netgear AX1800 PCIe Adapter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Netgear",
+      "condition": "new"
+    },
+    {
+      "name": "Tenda Wireless USB Adapter (Demo)",
+      "price": 4600,
+      "specs": {
+        "Interface": "USB",
+        "Wireless standard": "Model dependent",
+        "Compatibility": "Check operating system",
+        "Brand": "Tenda",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/wi-fi-adapters-10.webp",
+      "description": "Tenda Wireless USB Adapter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Tenda",
+      "condition": "new"
+    }
+  ],
+  "cables-connectors": [
+    {
+      "name": "D-Link HDMI 2.1 Cable 2m (Demo)",
+      "price": 499,
+      "specs": {
+        "Use": "Indoor",
+        "Connector": "Model dependent",
+        "Length": "Sample listing; confirm before order",
+        "Use case": "Data and network connectivity",
+        "Brand": "D-Link",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cables-connectors-1.webp",
+      "description": "D-Link HDMI 2.1 Cable 2m (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "D-Link",
+      "condition": "new"
+    },
+    {
+      "name": "Belkin Cat6 Ethernet Cable 5m (Demo)",
+      "price": 700,
+      "specs": {
+        "Use": "Indoor",
+        "Connector": "Model dependent",
+        "Length": "Sample listing; confirm before order",
+        "Use case": "Data and network connectivity",
+        "Brand": "Belkin",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cables-connectors-2.webp",
+      "description": "Belkin Cat6 Ethernet Cable 5m (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Belkin",
+      "condition": "new"
+    },
+    {
+      "name": "UGREEN USB-C Cable 1m (Demo)",
+      "price": 900,
+      "specs": {
+        "Use": "Indoor",
+        "Connector": "Model dependent",
+        "Length": "Sample listing; confirm before order",
+        "Use case": "Data and network connectivity",
+        "Brand": "UGREEN",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cables-connectors-3.webp",
+      "description": "UGREEN USB-C Cable 1m (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "UGREEN",
+      "condition": "new"
+    },
+    {
+      "name": "Portronics DisplayPort Cable 2m (Demo)",
+      "price": 1400,
+      "specs": {
+        "Use": "Indoor",
+        "Connector": "Model dependent",
+        "Length": "Sample listing; confirm before order",
+        "Use case": "Data and network connectivity",
+        "Brand": "Portronics",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cables-connectors-4.webp",
+      "description": "Portronics DisplayPort Cable 2m (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Portronics",
+      "condition": "new"
+    },
+    {
+      "name": "Honeywell VGA Cable 3m (Demo)",
+      "price": 1600,
+      "specs": {
+        "Use": "Indoor",
+        "Connector": "Model dependent",
+        "Length": "Sample listing; confirm before order",
+        "Use case": "Data and network connectivity",
+        "Brand": "Honeywell",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cables-connectors-5.webp",
+      "description": "Honeywell VGA Cable 3m (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Honeywell",
+      "condition": "new"
+    },
+    {
+      "name": "Amazon Basics USB Hub 4-Port (Demo)",
+      "price": 2100,
+      "specs": {
+        "Use": "Indoor",
+        "Connector": "Model dependent",
+        "Length": "Sample listing; confirm before order",
+        "Use case": "Data and network connectivity",
+        "Brand": "Amazon Basics",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cables-connectors-6.webp",
+      "description": "Amazon Basics USB Hub 4-Port (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Amazon Basics",
+      "condition": "new"
+    },
+    {
+      "name": "D-Link Type-C Multiport Hub (Demo)",
+      "price": 2300,
+      "specs": {
+        "Use": "Indoor",
+        "Connector": "Model dependent",
+        "Length": "Sample listing; confirm before order",
+        "Use case": "Data and network connectivity",
+        "Brand": "D-Link",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cables-connectors-7.webp",
+      "description": "D-Link Type-C Multiport Hub (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "D-Link",
+      "condition": "new"
+    },
+    {
+      "name": "Belkin RJ45 Connector Pack (Demo)",
+      "price": 2900,
+      "specs": {
+        "Use": "Indoor",
+        "Connector": "Model dependent",
+        "Length": "Sample listing; confirm before order",
+        "Use case": "Data and network connectivity",
+        "Brand": "Belkin",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cables-connectors-8.webp",
+      "description": "Belkin RJ45 Connector Pack (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Belkin",
+      "condition": "new"
+    },
+    {
+      "name": "UGREEN Power Cable 1.5m (Demo)",
+      "price": 3000,
+      "specs": {
+        "Use": "Indoor",
+        "Connector": "Model dependent",
+        "Length": "Sample listing; confirm before order",
+        "Use case": "Data and network connectivity",
+        "Brand": "UGREEN",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cables-connectors-9.webp",
+      "description": "UGREEN Power Cable 1.5m (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "UGREEN",
+      "condition": "new"
+    },
+    {
+      "name": "Portronics USB Extension Cable (Demo)",
+      "price": 3600,
+      "specs": {
+        "Use": "Indoor",
+        "Connector": "Model dependent",
+        "Length": "Sample listing; confirm before order",
+        "Use case": "Data and network connectivity",
+        "Brand": "Portronics",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cables-connectors-10.webp",
+      "description": "Portronics USB Extension Cable (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Portronics",
+      "condition": "new"
+    }
+  ],
+  "computer-accessories": [
+    {
+      "name": "Logitech Laptop Cooling Pad (Demo)",
+      "price": 600,
+      "specs": {
+        "Compatibility": "Universal",
+        "Use case": "Everyday computer use",
+        "Package contents": "As shown in product listing",
+        "Brand": "Logitech",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-accessories-1.webp",
+      "description": "Logitech Laptop Cooling Pad (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Logitech",
+      "condition": "new"
+    },
+    {
+      "name": "Dell USB-C Docking Station (Demo)",
+      "price": 1300,
+      "specs": {
+        "Compatibility": "Universal",
+        "Use case": "Everyday computer use",
+        "Package contents": "As shown in product listing",
+        "Brand": "Dell",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-accessories-2.webp",
+      "description": "Dell USB-C Docking Station (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "new"
+    },
+    {
+      "name": "HP Laptop Sleeve 15-inch (Demo)",
+      "price": 1500,
+      "specs": {
+        "Compatibility": "Universal",
+        "Use case": "Everyday computer use",
+        "Package contents": "As shown in product listing",
+        "Brand": "HP",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-accessories-3.webp",
+      "description": "HP Laptop Sleeve 15-inch (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HP",
+      "condition": "new"
+    },
+    {
+      "name": "Lenovo Webcam Full HD (Demo)",
+      "price": 2300,
+      "specs": {
+        "Compatibility": "Universal",
+        "Use case": "Everyday computer use",
+        "Package contents": "As shown in product listing",
+        "Brand": "Lenovo",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-accessories-4.webp",
+      "description": "Lenovo Webcam Full HD (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Lenovo",
+      "condition": "new"
+    },
+    {
+      "name": "Portronics USB Hub 7-Port (Demo)",
+      "price": 2300,
+      "specs": {
+        "Compatibility": "Universal",
+        "Use case": "Everyday computer use",
+        "Package contents": "As shown in product listing",
+        "Brand": "Portronics",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-accessories-5.webp",
+      "description": "Portronics USB Hub 7-Port (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Portronics",
+      "condition": "new"
+    },
+    {
+      "name": "Zebronics Laptop Stand Aluminium (Demo)",
+      "price": 3200,
+      "specs": {
+        "Compatibility": "Universal",
+        "Use case": "Everyday computer use",
+        "Package contents": "As shown in product listing",
+        "Brand": "Zebronics",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-accessories-6.webp",
+      "description": "Zebronics Laptop Stand Aluminium (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Zebronics",
+      "condition": "new"
+    },
+    {
+      "name": "Belkin External DVD Writer (Demo)",
+      "price": 3200,
+      "specs": {
+        "Compatibility": "Universal",
+        "Use case": "Everyday computer use",
+        "Package contents": "As shown in product listing",
+        "Brand": "Belkin",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-accessories-7.webp",
+      "description": "Belkin External DVD Writer (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Belkin",
+      "condition": "new"
+    },
+    {
+      "name": "Anker Headset with Mic (Demo)",
+      "price": 4100,
+      "specs": {
+        "Compatibility": "Universal",
+        "Use case": "Everyday computer use",
+        "Package contents": "As shown in product listing",
+        "Brand": "Anker",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-accessories-8.webp",
+      "description": "Anker Headset with Mic (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Anker",
+      "condition": "new"
+    },
+    {
+      "name": "Logitech Laptop Charger Adapter (Demo)",
+      "price": 4000,
+      "specs": {
+        "Compatibility": "Universal",
+        "Use case": "Everyday computer use",
+        "Package contents": "As shown in product listing",
+        "Brand": "Logitech",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-accessories-9.webp",
+      "description": "Logitech Laptop Charger Adapter (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Logitech",
+      "condition": "new"
+    },
+    {
+      "name": "Dell Cable Management Kit (Demo)",
+      "price": 5000,
+      "specs": {
+        "Compatibility": "Universal",
+        "Use case": "Everyday computer use",
+        "Package contents": "As shown in product listing",
+        "Brand": "Dell",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/computer-accessories-10.webp",
+      "description": "Dell Cable Management Kit (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "new"
+    }
+  ],
+  "keyboards-mouse": [
+    {
+      "name": "Logitech Wireless Keyboard Mouse Combo (Demo)",
+      "price": 600,
+      "specs": {
+        "Interface": "USB",
+        "Connection": "Wired / wireless (demo)",
+        "Use case": "Desktop and laptop input",
+        "Brand": "Logitech",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/keyboards-mouse-1.webp",
+      "description": "Logitech Wireless Keyboard Mouse Combo (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Logitech",
+      "condition": "new"
+    },
+    {
+      "name": "Dell Mechanical Gaming Keyboard (Demo)",
+      "price": 1300,
+      "specs": {
+        "Interface": "USB",
+        "Connection": "Wired / wireless (demo)",
+        "Use case": "Desktop and laptop input",
+        "Brand": "Dell",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/keyboards-mouse-2.webp",
+      "description": "Dell Mechanical Gaming Keyboard (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "new"
+    },
+    {
+      "name": "HP Ergonomic Wireless Mouse (Demo)",
+      "price": 1500,
+      "specs": {
+        "Interface": "USB",
+        "Connection": "Wired / wireless (demo)",
+        "Use case": "Desktop and laptop input",
+        "Brand": "HP",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/keyboards-mouse-3.webp",
+      "description": "HP Ergonomic Wireless Mouse (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HP",
+      "condition": "new"
+    },
+    {
+      "name": "Lenovo USB Optical Mouse (Demo)",
+      "price": 2300,
+      "specs": {
+        "Interface": "USB",
+        "Connection": "Wired / wireless (demo)",
+        "Use case": "Desktop and laptop input",
+        "Brand": "Lenovo",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/keyboards-mouse-4.webp",
+      "description": "Lenovo USB Optical Mouse (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Lenovo",
+      "condition": "new"
+    },
+    {
+      "name": "Razer Compact Bluetooth Keyboard (Demo)",
+      "price": 2300,
+      "specs": {
+        "Interface": "USB",
+        "Connection": "Wired / wireless (demo)",
+        "Use case": "Desktop and laptop input",
+        "Brand": "Razer",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/keyboards-mouse-5.webp",
+      "description": "Razer Compact Bluetooth Keyboard (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Razer",
+      "condition": "new"
+    },
+    {
+      "name": "Redragon RGB Gaming Mouse (Demo)",
+      "price": 3200,
+      "specs": {
+        "Interface": "USB",
+        "Connection": "Wired / wireless (demo)",
+        "Use case": "Desktop and laptop input",
+        "Brand": "Redragon",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/keyboards-mouse-6.webp",
+      "description": "Redragon RGB Gaming Mouse (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Redragon",
+      "condition": "new"
+    },
+    {
+      "name": "Zebronics Office Keyboard USB (Demo)",
+      "price": 3200,
+      "specs": {
+        "Interface": "USB",
+        "Connection": "Wired / wireless (demo)",
+        "Use case": "Desktop and laptop input",
+        "Brand": "Zebronics",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/keyboards-mouse-7.webp",
+      "description": "Zebronics Office Keyboard USB (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Zebronics",
+      "condition": "new"
+    },
+    {
+      "name": "Corsair Silent Wireless Mouse (Demo)",
+      "price": 4100,
+      "specs": {
+        "Interface": "USB",
+        "Connection": "Wired / wireless (demo)",
+        "Use case": "Desktop and laptop input",
+        "Brand": "Corsair",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/keyboards-mouse-8.webp",
+      "description": "Corsair Silent Wireless Mouse (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Corsair",
+      "condition": "new"
+    },
+    {
+      "name": "Logitech Mechanical Keyboard TKL (Demo)",
+      "price": 4000,
+      "specs": {
+        "Interface": "USB",
+        "Connection": "Wired / wireless (demo)",
+        "Use case": "Desktop and laptop input",
+        "Brand": "Logitech",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/keyboards-mouse-9.webp",
+      "description": "Logitech Mechanical Keyboard TKL (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Logitech",
+      "condition": "new"
+    },
+    {
+      "name": "Dell Precision Wireless Combo (Demo)",
+      "price": 5000,
+      "specs": {
+        "Interface": "USB",
+        "Connection": "Wired / wireless (demo)",
+        "Use case": "Desktop and laptop input",
+        "Brand": "Dell",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/keyboards-mouse-10.webp",
+      "description": "Dell Precision Wireless Combo (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "new"
+    }
+  ],
+  "cctv-cameras": [
+    {
+      "name": "CP Plus 2MP Dome CCTV Camera (Demo)",
+      "price": 1300,
+      "specs": {
+        "Night vision": "Yes",
+        "Resolution": "2MP / 4MP class (demo)",
+        "Use case": "Indoor / outdoor surveillance",
+        "Brand": "CP Plus",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cctv-cameras-1.webp",
+      "description": "CP Plus 2MP Dome CCTV Camera (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "CP Plus",
+      "condition": "new"
+    },
+    {
+      "name": "Hikvision 5MP Bullet CCTV Camera (Demo)",
+      "price": 2400,
+      "specs": {
+        "Night vision": "Yes",
+        "Resolution": "2MP / 4MP class (demo)",
+        "Use case": "Indoor / outdoor surveillance",
+        "Brand": "Hikvision",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cctv-cameras-2.webp",
+      "description": "Hikvision 5MP Bullet CCTV Camera (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Hikvision",
+      "condition": "new"
+    },
+    {
+      "name": "Dahua 4MP IP Dome Camera (Demo)",
+      "price": 2400,
+      "specs": {
+        "Night vision": "Yes",
+        "Resolution": "2MP / 4MP class (demo)",
+        "Use case": "Indoor / outdoor surveillance",
+        "Brand": "Dahua",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cctv-cameras-3.webp",
+      "description": "Dahua 4MP IP Dome Camera (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dahua",
+      "condition": "new"
+    },
+    {
+      "name": "Prama Outdoor IR Bullet Camera (Demo)",
+      "price": 3600,
+      "specs": {
+        "Night vision": "Yes",
+        "Resolution": "2MP / 4MP class (demo)",
+        "Use case": "Indoor / outdoor surveillance",
+        "Brand": "Prama",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cctv-cameras-4.webp",
+      "description": "Prama Outdoor IR Bullet Camera (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Prama",
+      "condition": "new"
+    },
+    {
+      "name": "Axis Full Colour Night Vision Camera (Demo)",
+      "price": 3400,
+      "specs": {
+        "Night vision": "Yes",
+        "Resolution": "2MP / 4MP class (demo)",
+        "Use case": "Indoor / outdoor surveillance",
+        "Brand": "Axis",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cctv-cameras-5.webp",
+      "description": "Axis Full Colour Night Vision Camera (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Axis",
+      "condition": "new"
+    },
+    {
+      "name": "Godrej PTZ Network Camera (Demo)",
+      "price": 4800,
+      "specs": {
+        "Night vision": "Yes",
+        "Resolution": "2MP / 4MP class (demo)",
+        "Use case": "Indoor / outdoor surveillance",
+        "Brand": "Godrej",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cctv-cameras-6.webp",
+      "description": "Godrej PTZ Network Camera (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Godrej",
+      "condition": "new"
+    },
+    {
+      "name": "HiLook Wi-Fi Indoor Camera (Demo)",
+      "price": 4500,
+      "specs": {
+        "Night vision": "Yes",
+        "Resolution": "2MP / 4MP class (demo)",
+        "Use case": "Indoor / outdoor surveillance",
+        "Brand": "HiLook",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cctv-cameras-7.webp",
+      "description": "HiLook Wi-Fi Indoor Camera (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HiLook",
+      "condition": "new"
+    },
+    {
+      "name": "CP Plus Turret CCTV Camera (Demo)",
+      "price": 6000,
+      "specs": {
+        "Night vision": "Yes",
+        "Resolution": "2MP / 4MP class (demo)",
+        "Use case": "Indoor / outdoor surveillance",
+        "Brand": "CP Plus",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cctv-cameras-8.webp",
+      "description": "CP Plus Turret CCTV Camera (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "CP Plus",
+      "condition": "new"
+    },
+    {
+      "name": "Hikvision AI Smart CCTV Camera (Demo)",
+      "price": 5600,
+      "specs": {
+        "Night vision": "Yes",
+        "Resolution": "2MP / 4MP class (demo)",
+        "Use case": "Indoor / outdoor surveillance",
+        "Brand": "Hikvision",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cctv-cameras-9.webp",
+      "description": "Hikvision AI Smart CCTV Camera (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Hikvision",
+      "condition": "new"
+    },
+    {
+      "name": "Dahua Vandal Proof Dome Camera (Demo)",
+      "price": 7200,
+      "specs": {
+        "Night vision": "Yes",
+        "Resolution": "2MP / 4MP class (demo)",
+        "Use case": "Indoor / outdoor surveillance",
+        "Brand": "Dahua",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/cctv-cameras-10.webp",
+      "description": "Dahua Vandal Proof Dome Camera (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dahua",
+      "condition": "new"
+    }
+  ],
+  "dvr-nvr": [
+    {
+      "name": "CP Plus 4 Channel DVR (Demo)",
+      "price": 3200,
+      "specs": {
+        "Storage": "Drive sold separately",
+        "Channels": "4 / 8 / 16 channel class (demo)",
+        "Compatibility": "Check camera protocol",
+        "Brand": "CP Plus",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/dvr-nvr-1.webp",
+      "description": "CP Plus 4 Channel DVR (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "CP Plus",
+      "condition": "new"
+    },
+    {
+      "name": "Hikvision 8 Channel DVR (Demo)",
+      "price": 5400,
+      "specs": {
+        "Storage": "Drive sold separately",
+        "Channels": "4 / 8 / 16 channel class (demo)",
+        "Compatibility": "Check camera protocol",
+        "Brand": "Hikvision",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/dvr-nvr-2.webp",
+      "description": "Hikvision 8 Channel DVR (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Hikvision",
+      "condition": "new"
+    },
+    {
+      "name": "Dahua 16 Channel DVR (Demo)",
+      "price": 5000,
+      "specs": {
+        "Storage": "Drive sold separately",
+        "Channels": "4 / 8 / 16 channel class (demo)",
+        "Compatibility": "Check camera protocol",
+        "Brand": "Dahua",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/dvr-nvr-3.webp",
+      "description": "Dahua 16 Channel DVR (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dahua",
+      "condition": "new"
+    },
+    {
+      "name": "Prama 32 Channel DVR (Demo)",
+      "price": 7500,
+      "specs": {
+        "Storage": "Drive sold separately",
+        "Channels": "4 / 8 / 16 channel class (demo)",
+        "Compatibility": "Check camera protocol",
+        "Brand": "Prama",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/dvr-nvr-4.webp",
+      "description": "Prama 32 Channel DVR (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Prama",
+      "condition": "new"
+    },
+    {
+      "name": "Axis 4 Channel NVR PoE (Demo)",
+      "price": 6700,
+      "specs": {
+        "Storage": "Drive sold separately",
+        "Channels": "4 / 8 / 16 channel class (demo)",
+        "Compatibility": "Check camera protocol",
+        "Brand": "Axis",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/dvr-nvr-5.webp",
+      "description": "Axis 4 Channel NVR PoE (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Axis",
+      "condition": "new"
+    },
+    {
+      "name": "Godrej 8 Channel NVR PoE (Demo)",
+      "price": 9600,
+      "specs": {
+        "Storage": "Drive sold separately",
+        "Channels": "4 / 8 / 16 channel class (demo)",
+        "Compatibility": "Check camera protocol",
+        "Brand": "Godrej",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/dvr-nvr-6.webp",
+      "description": "Godrej 8 Channel NVR PoE (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Godrej",
+      "condition": "new"
+    },
+    {
+      "name": "CP Plus 16 Channel Network NVR (Demo)",
+      "price": 8400,
+      "specs": {
+        "Storage": "Drive sold separately",
+        "Channels": "4 / 8 / 16 channel class (demo)",
+        "Compatibility": "Check camera protocol",
+        "Brand": "CP Plus",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/dvr-nvr-7.webp",
+      "description": "CP Plus 16 Channel Network NVR (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "CP Plus",
+      "condition": "new"
+    },
+    {
+      "name": "Hikvision 32 Channel Network NVR (Demo)",
+      "price": 11700,
+      "specs": {
+        "Storage": "Drive sold separately",
+        "Channels": "4 / 8 / 16 channel class (demo)",
+        "Compatibility": "Check camera protocol",
+        "Brand": "Hikvision",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/dvr-nvr-8.webp",
+      "description": "Hikvision 32 Channel Network NVR (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Hikvision",
+      "condition": "new"
+    },
+    {
+      "name": "Dahua Hybrid XVR Recorder (Demo)",
+      "price": 10100,
+      "specs": {
+        "Storage": "Drive sold separately",
+        "Channels": "4 / 8 / 16 channel class (demo)",
+        "Compatibility": "Check camera protocol",
+        "Brand": "Dahua",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/dvr-nvr-9.webp",
+      "description": "Dahua Hybrid XVR Recorder (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dahua",
+      "condition": "new"
+    },
+    {
+      "name": "Prama 4K NVR Recorder (Demo)",
+      "price": 13800,
+      "specs": {
+        "Storage": "Drive sold separately",
+        "Channels": "4 / 8 / 16 channel class (demo)",
+        "Compatibility": "Check camera protocol",
+        "Brand": "Prama",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/dvr-nvr-10.webp",
+      "description": "Prama 4K NVR Recorder (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Prama",
+      "condition": "new"
+    }
+  ],
+  "ups-power-backup": [
+    {
+      "name": "APC 600VA Home UPS (Demo)",
+      "price": 2300,
+      "specs": {
+        "Use": "Desktop and router",
+        "Capacity": "VA rating model dependent",
+        "Backup time": "Depends on connected load and battery",
+        "Use case": "Power backup",
+        "Brand": "APC",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ups-power-backup-1.webp",
+      "description": "APC 600VA Home UPS (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "APC",
+      "condition": "new"
+    },
+    {
+      "name": "Microtek 1KVA Line Interactive UPS (Demo)",
+      "price": 3900,
+      "specs": {
+        "Use": "Desktop and router",
+        "Capacity": "VA rating model dependent",
+        "Backup time": "Depends on connected load and battery",
+        "Use case": "Power backup",
+        "Brand": "Microtek",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ups-power-backup-2.webp",
+      "description": "Microtek 1KVA Line Interactive UPS (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Microtek",
+      "condition": "new"
+    },
+    {
+      "name": "Numeric 2KVA Online UPS (Demo)",
+      "price": 3700,
+      "specs": {
+        "Use": "Desktop and router",
+        "Capacity": "VA rating model dependent",
+        "Backup time": "Depends on connected load and battery",
+        "Use case": "Power backup",
+        "Brand": "Numeric",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ups-power-backup-3.webp",
+      "description": "Numeric 2KVA Online UPS (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Numeric",
+      "condition": "new"
+    },
+    {
+      "name": "Eaton 3KVA Online UPS (Demo)",
+      "price": 5600,
+      "specs": {
+        "Use": "Desktop and router",
+        "Capacity": "VA rating model dependent",
+        "Backup time": "Depends on connected load and battery",
+        "Use case": "Power backup",
+        "Brand": "Eaton",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ups-power-backup-4.webp",
+      "description": "Eaton 3KVA Online UPS (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Eaton",
+      "condition": "new"
+    },
+    {
+      "name": "CyberPower 1.1KVA Desktop UPS (Demo)",
+      "price": 5100,
+      "specs": {
+        "Use": "Desktop and router",
+        "Capacity": "VA rating model dependent",
+        "Backup time": "Depends on connected load and battery",
+        "Use case": "Power backup",
+        "Brand": "CyberPower",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ups-power-backup-5.webp",
+      "description": "CyberPower 1.1KVA Desktop UPS (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "CyberPower",
+      "condition": "new"
+    },
+    {
+      "name": "Artis 2KVA Rack UPS (Demo)",
+      "price": 7300,
+      "specs": {
+        "Use": "Desktop and router",
+        "Capacity": "VA rating model dependent",
+        "Backup time": "Depends on connected load and battery",
+        "Use case": "Power backup",
+        "Brand": "Artis",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ups-power-backup-6.webp",
+      "description": "Artis 2KVA Rack UPS (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Artis",
+      "condition": "new"
+    },
+    {
+      "name": "APC 3KVA Tower UPS (Demo)",
+      "price": 6500,
+      "specs": {
+        "Use": "Desktop and router",
+        "Capacity": "VA rating model dependent",
+        "Backup time": "Depends on connected load and battery",
+        "Use case": "Power backup",
+        "Brand": "APC",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ups-power-backup-7.webp",
+      "description": "APC 3KVA Tower UPS (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "APC",
+      "condition": "new"
+    },
+    {
+      "name": "Microtek Battery Backup Unit (Demo)",
+      "price": 9000,
+      "specs": {
+        "Use": "Desktop and router",
+        "Capacity": "VA rating model dependent",
+        "Backup time": "Depends on connected load and battery",
+        "Use case": "Power backup",
+        "Brand": "Microtek",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ups-power-backup-8.webp",
+      "description": "Microtek Battery Backup Unit (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Microtek",
+      "condition": "new"
+    },
+    {
+      "name": "Numeric Network Rack UPS (Demo)",
+      "price": 7900,
+      "specs": {
+        "Use": "Desktop and router",
+        "Capacity": "VA rating model dependent",
+        "Backup time": "Depends on connected load and battery",
+        "Use case": "Power backup",
+        "Brand": "Numeric",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ups-power-backup-9.webp",
+      "description": "Numeric Network Rack UPS (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Numeric",
+      "condition": "new"
+    },
+    {
+      "name": "Eaton Server Online UPS (Demo)",
+      "price": 10600,
+      "specs": {
+        "Use": "Desktop and router",
+        "Capacity": "VA rating model dependent",
+        "Backup time": "Depends on connected load and battery",
+        "Use case": "Power backup",
+        "Brand": "Eaton",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/ups-power-backup-10.webp",
+      "description": "Eaton Server Online UPS (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Eaton",
+      "condition": "new"
+    }
+  ],
+  "servers-storage": [
+    {
+      "name": "Dell 1U Rack Server Xeon (Demo)",
+      "price": 28800,
+      "specs": {
+        "Use": "Small office",
+        "Use case": "Centralized computing and storage",
+        "Expandability": "Model dependent",
+        "Deployment": "Confirm configuration before order",
+        "Brand": "Dell",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/servers-storage-1.webp",
+      "description": "Dell 1U Rack Server Xeon (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "new"
+    },
+    {
+      "name": "HPE 2U Rack Server Xeon (Demo)",
+      "price": 45700,
+      "specs": {
+        "Use": "Small office",
+        "Use case": "Centralized computing and storage",
+        "Expandability": "Model dependent",
+        "Deployment": "Confirm configuration before order",
+        "Brand": "HPE",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/servers-storage-2.webp",
+      "description": "HPE 2U Rack Server Xeon (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HPE",
+      "condition": "new"
+    },
+    {
+      "name": "Lenovo Tower Server 32GB (Demo)",
+      "price": 39000,
+      "specs": {
+        "Use": "Small office",
+        "Use case": "Centralized computing and storage",
+        "Expandability": "Model dependent",
+        "Deployment": "Confirm configuration before order",
+        "Brand": "Lenovo",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/servers-storage-3.webp",
+      "description": "Lenovo Tower Server 32GB (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Lenovo",
+      "condition": "new"
+    },
+    {
+      "name": "Cisco Tower Server 64GB (Demo)",
+      "price": 59300,
+      "specs": {
+        "Use": "Small office",
+        "Use case": "Centralized computing and storage",
+        "Expandability": "Model dependent",
+        "Deployment": "Confirm configuration before order",
+        "Brand": "Cisco",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/servers-storage-4.webp",
+      "description": "Cisco Tower Server 64GB (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Cisco",
+      "condition": "new"
+    },
+    {
+      "name": "Supermicro Entry Rack Server (Demo)",
+      "price": 49300,
+      "specs": {
+        "Use": "Small office",
+        "Use case": "Centralized computing and storage",
+        "Expandability": "Model dependent",
+        "Deployment": "Confirm configuration before order",
+        "Brand": "Supermicro",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/servers-storage-5.webp",
+      "description": "Supermicro Entry Rack Server (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Supermicro",
+      "condition": "new"
+    },
+    {
+      "name": "Fujitsu Virtualisation Host Server (Demo)",
+      "price": 72900,
+      "specs": {
+        "Use": "Small office",
+        "Use case": "Centralized computing and storage",
+        "Expandability": "Model dependent",
+        "Deployment": "Confirm configuration before order",
+        "Brand": "Fujitsu",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/servers-storage-6.webp",
+      "description": "Fujitsu Virtualisation Host Server (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Fujitsu",
+      "condition": "new"
+    },
+    {
+      "name": "Dell NAS 4-Bay Storage (Demo)",
+      "price": 59500,
+      "specs": {
+        "Use": "Small office",
+        "Use case": "Centralized computing and storage",
+        "Expandability": "Model dependent",
+        "Deployment": "Confirm configuration before order",
+        "Brand": "Dell",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/servers-storage-7.webp",
+      "description": "Dell NAS 4-Bay Storage (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Dell",
+      "condition": "new"
+    },
+    {
+      "name": "HPE NAS 8-Bay Storage (Demo)",
+      "price": 86500,
+      "specs": {
+        "Use": "Small office",
+        "Use case": "Centralized computing and storage",
+        "Expandability": "Model dependent",
+        "Deployment": "Confirm configuration before order",
+        "Brand": "HPE",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/servers-storage-8.webp",
+      "description": "HPE NAS 8-Bay Storage (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "HPE",
+      "condition": "new"
+    },
+    {
+      "name": "Lenovo Rack Storage Array (Demo)",
+      "price": 69700,
+      "specs": {
+        "Use": "Small office",
+        "Use case": "Centralized computing and storage",
+        "Expandability": "Model dependent",
+        "Deployment": "Confirm configuration before order",
+        "Brand": "Lenovo",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/servers-storage-9.webp",
+      "description": "Lenovo Rack Storage Array (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Lenovo",
+      "condition": "new"
+    },
+    {
+      "name": "Cisco GPU Workstation Server (Demo)",
+      "price": 100100,
+      "specs": {
+        "Use": "Small office",
+        "Use case": "Centralized computing and storage",
+        "Expandability": "Model dependent",
+        "Deployment": "Confirm configuration before order",
+        "Brand": "Cisco",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/servers-storage-10.webp",
+      "description": "Cisco GPU Workstation Server (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Cisco",
+      "condition": "new"
+    }
+  ],
+  "software-licences": [
+    {
+      "name": "Microsoft Windows Professional Licence (Demo)",
+      "price": 1800,
+      "specs": {
+        "Delivery": "Demo only",
+        "Activation": "Subject to licence terms",
+        "Compatibility": "Check edition and system requirements",
+        "Brand": "Microsoft",
+        "Model": "Sample 100",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/software-licences-1.webp",
+      "description": "Microsoft Windows Professional Licence (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Microsoft",
+      "condition": "new"
+    },
+    {
+      "name": "Adobe Microsoft Office Suite (Demo)",
+      "price": 3200,
+      "specs": {
+        "Delivery": "Demo only",
+        "Activation": "Subject to licence terms",
+        "Compatibility": "Check edition and system requirements",
+        "Brand": "Adobe",
+        "Model": "Sample 101",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/software-licences-2.webp",
+      "description": "Adobe Microsoft Office Suite (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Adobe",
+      "condition": "new"
+    },
+    {
+      "name": "ESET Microsoft 365 Business (Demo)",
+      "price": 3000,
+      "specs": {
+        "Delivery": "Demo only",
+        "Activation": "Subject to licence terms",
+        "Compatibility": "Check edition and system requirements",
+        "Brand": "ESET",
+        "Model": "Sample 102",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/software-licences-3.webp",
+      "description": "ESET Microsoft 365 Business (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ESET",
+      "condition": "new"
+    },
+    {
+      "name": "Quick Heal Endpoint Security 1 Year (Demo)",
+      "price": 4600,
+      "specs": {
+        "Delivery": "Demo only",
+        "Activation": "Subject to licence terms",
+        "Compatibility": "Check edition and system requirements",
+        "Brand": "Quick Heal",
+        "Model": "Sample 103",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/software-licences-4.webp",
+      "description": "Quick Heal Endpoint Security 1 Year (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Quick Heal",
+      "condition": "new"
+    },
+    {
+      "name": "Kaspersky Antivirus 3 User Pack (Demo)",
+      "price": 4300,
+      "specs": {
+        "Delivery": "Demo only",
+        "Activation": "Subject to licence terms",
+        "Compatibility": "Check edition and system requirements",
+        "Brand": "Kaspersky",
+        "Model": "Sample 104",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/software-licences-5.webp",
+      "description": "Kaspersky Antivirus 3 User Pack (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Kaspersky",
+      "condition": "new"
+    },
+    {
+      "name": "Autodesk PDF Editor Licence (Demo)",
+      "price": 6000,
+      "specs": {
+        "Delivery": "Demo only",
+        "Activation": "Subject to licence terms",
+        "Compatibility": "Check edition and system requirements",
+        "Brand": "Autodesk",
+        "Model": "Sample 105",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/software-licences-6.webp",
+      "description": "Autodesk PDF Editor Licence (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Autodesk",
+      "condition": "new"
+    },
+    {
+      "name": "Microsoft Graphic Design Suite (Demo)",
+      "price": 5500,
+      "specs": {
+        "Delivery": "Demo only",
+        "Activation": "Subject to licence terms",
+        "Compatibility": "Check edition and system requirements",
+        "Brand": "Microsoft",
+        "Model": "Sample 106",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/software-licences-7.webp",
+      "description": "Microsoft Graphic Design Suite (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Microsoft",
+      "condition": "new"
+    },
+    {
+      "name": "Adobe CAD Software Licence (Demo)",
+      "price": 7500,
+      "specs": {
+        "Delivery": "Demo only",
+        "Activation": "Subject to licence terms",
+        "Compatibility": "Check edition and system requirements",
+        "Brand": "Adobe",
+        "Model": "Sample 107",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/software-licences-8.webp",
+      "description": "Adobe CAD Software Licence (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Adobe",
+      "condition": "new"
+    },
+    {
+      "name": "ESET Backup Software Licence (Demo)",
+      "price": 6700,
+      "specs": {
+        "Delivery": "Demo only",
+        "Activation": "Subject to licence terms",
+        "Compatibility": "Check edition and system requirements",
+        "Brand": "ESET",
+        "Model": "Sample 108",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/software-licences-9.webp",
+      "description": "ESET Backup Software Licence (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "ESET",
+      "condition": "new"
+    },
+    {
+      "name": "Quick Heal Remote Support Licence (Demo)",
+      "price": 8900,
+      "specs": {
+        "Delivery": "Demo only",
+        "Activation": "Subject to licence terms",
+        "Compatibility": "Check edition and system requirements",
+        "Brand": "Quick Heal",
+        "Model": "Sample 109",
+        "Condition": "New (demo)"
+      },
+      "image": "assets/images/placeholders/demo/software-licences-10.webp",
+      "description": "Quick Heal Remote Support Licence (Demo) is a sample PanipatHub catalogue listing for website preview. Brand and model names are included to demonstrate marketplace brand filters. This is dummy content: verify exact model, authenticity, compatibility, warranty, stock and final price with the seller before purchase.",
+      "brand": "Quick Heal",
+      "condition": "new"
+    }
+  ]
+}
